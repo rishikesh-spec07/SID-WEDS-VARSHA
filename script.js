@@ -502,34 +502,64 @@
     });
   }
 
+  const TARGET_MUSIC_VOLUME = 0.16;
+  let fadeTimer = null;
+
+  function fadeMusicTo(target) {
+    if (!audioEl) return;
+    if (fadeTimer) {
+      clearInterval(fadeTimer);
+      fadeTimer = null;
+    }
+    const step = 0.015;
+    fadeTimer = setInterval(() => {
+      if (!audioEl) return;
+      const diff = target - audioEl.volume;
+      if (Math.abs(diff) <= step) {
+        audioEl.volume = Math.max(0, Math.min(1, target));
+        clearInterval(fadeTimer);
+        fadeTimer = null;
+      } else {
+        audioEl.volume = Math.max(0, Math.min(1, audioEl.volume + Math.sign(diff) * step));
+      }
+    }, 120);
+  }
+
   function startMusic() {
     if (musicPlaying) return;
     musicPlaying = true;
     musicBtn?.classList.add("is-playing");
     musicBtn?.setAttribute("aria-pressed", "true");
 
-    // Try optional local mp3 first if user drops assets/music.mp3
     if (!audioEl) {
       audioEl = new Audio(CFG.optionalMusicPath);
       audioEl.loop = true;
-      audioEl.volume = 0.35;
+      audioEl.preload = "auto";
     }
+    audioEl.volume = 0;
 
-    audioEl.play().catch(() => {
-      // Fallback to gentle synthesized ambient chimes (zero errors, zero external deps)
-      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-      if (!AudioContextClass) return;
-      if (!audioCtx) audioCtx = new AudioContextClass();
-      if (audioCtx.state === "suspended") audioCtx.resume();
-      playSoftChimeChord();
-      chimeTimer = setInterval(playSoftChimeChord, 5200);
-    });
+    audioEl
+      .play()
+      .then(() => fadeMusicTo(TARGET_MUSIC_VOLUME))
+      .catch(() => {
+        // Fallback to gentle synthesized ambient chimes if audio fails to load
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        playSoftChimeChord();
+        chimeTimer = setInterval(playSoftChimeChord, 5200);
+      });
   }
 
   function stopMusic() {
     musicPlaying = false;
     musicBtn?.classList.remove("is-playing");
     musicBtn?.setAttribute("aria-pressed", "false");
+    if (fadeTimer) {
+      clearInterval(fadeTimer);
+      fadeTimer = null;
+    }
     if (audioEl) audioEl.pause();
     if (chimeTimer) {
       clearInterval(chimeTimer);
@@ -549,6 +579,7 @@
     overlay?.classList.add("is-opening");
     document.body.classList.remove("locked");
     startPetals();
+    startMusic();
     setTimeout(() => overlay?.classList.add("is-gone"), 1150);
   });
 
