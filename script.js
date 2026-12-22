@@ -54,7 +54,6 @@
       lblDate: "Date",
       lblTime: "Time",
       lblVenue: "Venue",
-      lblAttire: "Dress Code",
       addToCal: "Add to Calendar",
       directions: "Open Map",
       venueEyebrow: "THE CELEBRATION VENUE",
@@ -138,7 +137,6 @@
       lblDate: "दिनांक",
       lblTime: "वेळ",
       lblVenue: "स्थळ",
-      lblAttire: "पेहराव",
       addToCal: "कॅलेंडरमध्ये जोडा",
       directions: "नकाशा पहा",
       venueEyebrow: "विवाह स्थळ",
@@ -305,7 +303,6 @@
         const day = isMr ? ev.dayMr : ev.dayEn;
         const time = isMr ? ev.timeMr : ev.timeEn;
         const venue = isMr ? ev.venueMr : ev.venueEn;
-        const attire = isMr ? ev.attireMr : ev.attireEn;
 
         const mapButton = ev.mapUrl
           ? `<a href="${ev.mapUrl}" target="_blank" rel="noopener noreferrer" class="btn-soft">${dict.directions}</a>`
@@ -341,12 +338,6 @@
                     <circle cx="12" cy="10" r="3" />
                   </svg>
                   <span><strong>${dict.lblVenue}</strong>${venue}</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
-                    <path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8L12 3z" stroke-linejoin="round" />
-                  </svg>
-                  <span><strong>${dict.lblAttire}</strong>${attire}</span>
                 </li>
               </ul>
               <div class="event-footer">
