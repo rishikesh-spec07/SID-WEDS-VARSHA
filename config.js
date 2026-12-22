@@ -67,7 +67,7 @@ window.WEDDING_CONFIG = {
       venueEn: "The Gajraj Palace, Ausa Ring Rd, near Podar School, Khadgaon, Maharashtra 413531",
       venueMr: "द गजराज पॅलेस, औसा रिंग रोड, पोदार स्कूल जवळ, खडगाव, महाराष्ट्र ४१३५३१",
       mapUrl: "https://www.google.com/maps/dir//The+Gajraj+Palace,+Ausa+Ring+Rd,+near+Podar+School,+Khadgaon,+Maharashtra+413531/@18.5858461,73.8295808,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bcf818a891e4463:0x33603e35004568d5!2m2!1d76.5498943!2d18.3890669?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
-      image: "assets/hero-palace-blush.jpg",
+      image: "assets/gajraj-palace.jpg",
       icsStart: "20270216T050000Z",
       icsEnd: "20270216T100000Z",
     },
