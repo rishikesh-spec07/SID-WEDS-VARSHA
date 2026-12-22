@@ -78,7 +78,7 @@
       submitRsvp: "Send RSVP & Blessings",
       wishesEyebrow: "WALL OF LOVE",
       wishesTitle: "Warm Wishes",
-      footerDate: "15–16 February 2027 • Venue to be announced",
+      footerDate: "15–16 February 2027 • The Gajraj Palace, Khadgaon",
       footerClosing: "आपलीच उपस्थिती, हाच आमचा आशीर्वाद",
       dialogTitle: "Thank You for Your Blessings!",
       sendViaWa: "Confirm on WhatsApp",
@@ -162,7 +162,7 @@
       submitRsvp: "शुभेच्छा व प्रतिसाद पाठवा",
       wishesEyebrow: "शुभेच्छा संदेश",
       wishesTitle: "मनापासून शुभेच्छा",
-      footerDate: "१५–१६ फेब्रुवारी २०२७ • स्थळ लवकरच जाहीर होईल",
+      footerDate: "१५–१६ फेब्रुवारी २०२७ • द गजराज पॅलेस, खडगाव",
       footerClosing: "आपलीच उपस्थिती, हाच आमचा आशीर्वाद",
       dialogTitle: "आपल्या शुभेच्छांसाठी मनःपूर्वक धन्यवाद!",
       sendViaWa: "व्हॉट्सॲपवर कळवा",
@@ -380,7 +380,7 @@
       `DTSTART:${ev.icsStart}`,
       `DTEND:${ev.icsEnd}`,
       `SUMMARY:${CFG.groom.firstName} & ${CFG.bride.firstName} — ${ev.titleEn}`,
-      `DESCRIPTION:${ev.subtitleEn}. Venue to be announced soon.`,
+      `DESCRIPTION:${ev.subtitleEn}. Venue: ${ev.venueEn}`,
       `LOCATION:${ev.venueEn}`,
       "END:VEVENT",
       "END:VCALENDAR",
@@ -577,8 +577,10 @@
   });
 
   document.getElementById("share-wa-btn")?.addEventListener("click", () => {
+    const venueLine = `${CFG.venueNote.statusEn}, ${CFG.venueNote.descriptionEn}`;
+    const mapLine = CFG.venueNote.mapUrl ? `\nGoogle Maps: ${CFG.venueNote.mapUrl}` : "";
     const text = encodeURIComponent(
-      `|| श्री गणेशाय नमः ||\nYou are cordially invited to the wedding of ${CFG.groom.fullName} & ${CFG.bride.fullName}.\n\nHaldi: 15 Feb 2027\nWedding: 16 Feb 2027\n\nView Invitation: ${window.location.href}`
+      `|| श्री गणेशाय नमः ||\nYou are cordially invited to the wedding of ${CFG.groom.fullName} & ${CFG.bride.fullName}.\n\nHaldi: 15 Feb 2027\nWedding: 16 Feb 2027\nVenue: ${venueLine}${mapLine}\n\nView Invitation: ${window.location.href}`
     );
     window.open(`https://wa.me/?text=${text}`, "_blank", "noopener,noreferrer");
   });
