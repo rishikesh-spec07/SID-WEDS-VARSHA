@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Siddharth &amp; Varsha — Wedding Invitation | 16 Feb 2027</title>
-  <meta name="description" content="Save the date for the wedding of Siddharth Tandale and Varsha Chate. Haldi on 15 Feb 2027 &amp; Wedding on 16 Feb 2027." />
+  <meta name="description" content="With the blessings of our families, we invite you to celebrate the Haldi (15 Feb 2027) and Shubh Vivah (16 Feb 2027) of Siddharth Tandale &amp; Varsha Chate." />
   <meta property="og:title" content="Siddharth &amp; Varsha — Wedding Invitation" />
-  <meta property="og:description" content="Join us in celebrating the Haldi (15 Feb 2027) and Shubh Vivah (16 Feb 2027) of Siddharth Tandale &amp; Varsha Chate." />
+  <meta property="og:description" content="Haldi on 15 Feb 2027 &amp; Shubh Vivah on 16 Feb 2027 at The Gajraj Palace, Khadgaon." />
   <meta property="og:type" content="website" />
 
-  <!-- Preconnect & Google Fonts for luxury wedding stationery + crisp Marathi script -->
+  <!-- Fonts: Playfair/Cormorant editorial serif + Pinyon/Great Vibes romantic script + crisp Marathi -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -17,277 +17,331 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="locked">
-  <!-- Ambient Floating Petals Layer -->
+  <!-- Ambient Floating Rose Petals -->
   <canvas id="petal-canvas" aria-hidden="true"></canvas>
 
-  <!-- Opening Silk Curtain / Envelope Overlay -->
+  <!-- Subtle Language Toggle Top-Right -->
+  <div class="lang-float" role="group" aria-label="Language switch">
+    <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+    <button type="button" class="lang-btn" data-lang="mr">मराठी</button>
+  </div>
+
+  <!-- =====================================================================
+       OPENING GATE: Ornate Floral Arch Doors + "Turn the flower" Jeweled Clasp
+       ===================================================================== -->
   <div id="intro-overlay" class="intro-overlay" role="dialog" aria-modal="true" aria-label="Open Wedding Invitation">
-    <div class="intro-panel intro-left" aria-hidden="true"></div>
-    <div class="intro-panel intro-right" aria-hidden="true"></div>
-    <div class="intro-content">
-      <p class="auspicious-line" data-i18n="ganesh">|| श्री गणेशाय नमः ||</p>
-      <div class="wax-seal" aria-hidden="true">
-        <span class="seal-ring"></span>
-        <span class="seal-monogram">S <small>&amp;</small> V</span>
+    <div class="door-stage">
+      <div class="door-half door-left" aria-hidden="true">
+        <img src="assets/door-arch-frame.jpg" alt="" class="door-art" />
       </div>
-      <p class="intro-kicker" data-i18n="introKicker">You Are Cordially Invited</p>
-      <h1 class="intro-names">
-        <span class="script-word" data-name="groomFirst">Siddharth</span>
-        <span class="amp">&amp;</span>
-        <span class="script-word" data-name="brideFirst">Varsha</span>
-      </h1>
-      <p class="intro-date" data-i18n="introDate">15 &amp; 16 February 2027</p>
-      <button id="open-invite-btn" class="btn-primary btn-glow" type="button">
-        <span data-i18n="openInvite">Open Invitation</span>
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-          <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-      </button>
+      <div class="door-half door-right" aria-hidden="true">
+        <img src="assets/door-arch-frame.jpg" alt="" class="door-art" />
+      </div>
+
+      <!-- Center Typography on Doors -->
+      <div class="door-content">
+        <div class="ganesh-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 56" width="44" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M32 7c-3 0-5 2-5 4.5s2 3.5 5 3.5 5-1 5-3.5S35 7 32 7z" />
+            <path d="M21 19c-4-2-9 0-11 5-2 6 2 11 7 10 2-.5 3-2 4-4" />
+            <path d="M43 19c4-2 9 0 11 5 2 6-2 11-7 10-2-.5-3-2-4-4" />
+            <path d="M22 19c2-3 6-4 10-4s8 1 10 4c2 4 1 10-2 14-2 2-3 5-3 9 0 4-3 6-6 6-2 0-4-1.5-4-3.5 0-2 1.5-3 3-3" />
+            <path d="M28 24h0M36 24h0" stroke-width="2.6" />
+            <path d="M32 18v3" />
+            <path d="M25 32c1 1.5 2 2 3 2" />
+          </svg>
+        </div>
+
+        <p class="door-shubh">
+          <span class="hairline-short" aria-hidden="true"></span>
+          <span data-i18n="shubhVivah">शुभ विवाह</span>
+          <span class="hairline-short" aria-hidden="true"></span>
+        </p>
+
+        <h1 class="door-names">
+          <span class="door-name-serif" data-name="groomFirst">Siddharth</span>
+          <span class="door-amp">&amp;</span>
+          <span class="door-name-script" data-name="brideFirst">Varsha</span>
+        </h1>
+
+        <p class="door-meta" data-i18n="doorMeta">15–16 February 2027 • Khadgaon</p>
+
+        <!-- Interactive Jeweled Flower Clasp (Horizontal Gold Bolt + Rotating Lotus) -->
+        <button id="open-invite-btn" class="clasp-button" type="button" aria-label="Turn the flower to open invitation">
+          <span class="clasp-rod clasp-rod-left" aria-hidden="true"></span>
+          <span class="clasp-rod clasp-rod-right" aria-hidden="true"></span>
+          <span class="turn-arc" aria-hidden="true">
+            <svg viewBox="0 0 80 28" width="64" height="22" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path d="M12 22C24 6 56 6 68 22" stroke-linecap="round" />
+              <path d="M62 15l6 7-8 1" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="lotus-medallion" aria-hidden="true">
+            <svg viewBox="0 0 80 80" width="76" height="76">
+              <defs>
+                <radialGradient id="petalGrad" cx="50%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#ffd5df" />
+                  <stop offset="60%" stop-color="#df7b97" />
+                  <stop offset="100%" stop-color="#b44267" />
+                </radialGradient>
+                <radialGradient id="rubyGrad" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#ff8ea4" />
+                  <stop offset="50%" stop-color="#d11f4c" />
+                  <stop offset="100%" stop-color="#7c0a2a" />
+                </radialGradient>
+              </defs>
+              <g fill="url(#petalGrad)" stroke="#c79a4b" stroke-width="1.6">
+                <ellipse cx="40" cy="18" rx="9" ry="15" />
+                <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(45 40 40)" />
+                <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(90 40 40)" />
+                <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(135 40 40)" />
+                <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(180 40 40)" />
+                <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(225 40 40)" />
+                <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(270 40 40)" />
+                <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(315 40 40)" />
+              </g>
+              <circle cx="40" cy="40" r="14" fill="#e8c37a" stroke="#9f7229" stroke-width="1.5" />
+              <circle cx="40" cy="40" r="9.5" fill="url(#rubyGrad)" />
+              <circle cx="37" cy="36.5" r="2.6" fill="#ffdce5" opacity="0.85" />
+            </svg>
+          </span>
+        </button>
+
+        <p class="clasp-hint" data-i18n="turnFlower">Turn the flower</p>
+      </div>
+
+      <button id="skip-opening-btn" class="skip-pill" type="button" data-i18n="skipOpening">Skip opening</button>
     </div>
   </div>
 
-  <!-- Floating Controls: Language Toggle & Ambient Music -->
-  <header class="floating-controls" aria-label="Invitation controls">
-    <div class="lang-toggle" role="group" aria-label="Language switch">
-      <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
-      <button type="button" class="lang-btn" data-lang="mr">मराठी</button>
-    </div>
-    <button type="button" id="music-toggle" class="icon-pill" aria-label="Toggle ambient music" aria-pressed="false" title="Play / Mute music">
-      <svg class="icon-music-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
-        <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linejoin="round" />
-        <path d="M22 9l-6 6M16 9l6 6" stroke-linecap="round" />
-      </svg>
-      <svg class="icon-music-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
-        <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linejoin="round" />
-        <path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" stroke-linecap="round" />
-      </svg>
-    </button>
-  </header>
+  <!-- Floating Bottom Controls (Exact Reference Placement) -->
+  <button type="button" id="music-toggle" class="fab fab-left" aria-label="Toggle background music" aria-pressed="false" title="Play / Mute music">
+    <svg class="icon-music-on" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13" />
+      <circle cx="6" cy="18" r="3" />
+      <circle cx="18" cy="16" r="3" />
+    </svg>
+    <svg class="icon-music-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13" />
+      <circle cx="6" cy="18" r="3" />
+      <circle cx="18" cy="16" r="3" />
+      <line x1="3" y1="3" x2="21" y2="21" />
+    </svg>
+  </button>
 
-  <main id="main-content">
-    <!-- SECTION 1: Royal Blush Palace Hero (Inspired by Reference 1) -->
-    <section id="hero" class="hero-section">
-      <div class="hero-bg-layer" data-parallax="0.18">
-        <img src="assets/hero-palace-blush.jpg" alt="Dreamy pastel blush heritage palace framed by cherry blossoms" class="hero-bg-img" fetchpriority="high" />
-      </div>
-      <div class="hero-veil" aria-hidden="true"></div>
+  <button type="button" id="menu-toggle" class="fab fab-right" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <line x1="4" y1="7" x2="20" y2="7" />
+      <line x1="4" y1="12" x2="20" y2="12" />
+      <line x1="4" y1="17" x2="20" y2="17" />
+    </svg>
+  </button>
 
-      <div class="hero-content reveal">
-        <p class="hero-auspicious" data-i18n="ganesh">|| श्री गणेशाय नमः ||</p>
+  <nav id="nav-drawer" class="nav-drawer" aria-label="Section navigation" hidden>
+    <a href="#hero" data-i18n="navHome">Home</a>
+    <a href="#invitation" data-i18n="navInvite">Our Invitation</a>
+    <a href="#save-date" data-i18n="navDate">Save the Date</a>
+    <a href="#celebrations" data-i18n="navEvents">The Celebrations</a>
+    <a href="#moments" data-i18n="navMoments">Little Moments</a>
+    <a href="#venue" data-i18n="navVenue">Venue</a>
+    <a href="#rsvp" data-i18n="navRsvp">Your Reply</a>
+  </nav>
 
-        <div class="ornament-divider" aria-hidden="true">
-          <span class="hairline"></span>
-          <span class="blossom-dot"></span>
-          <span class="hairline"></span>
-        </div>
+  <!-- Main Invitation Column -->
+  <main id="main-content" class="invite-shell">
 
-        <p class="hero-kicker" data-i18n="saveTheDate">SAVE THE DATE</p>
+    <!-- 1. HERO: Sunlit Lake Palace Swing Scene -->
+    <section id="hero" class="hero-stage">
+      <img src="assets/hero-lake-swing.jpg" alt="Bride and groom seated together on a floral swing overlooking a serene lake palace at sunset" class="hero-scene-img" fetchpriority="high" />
+      <div class="hero-top-wash" aria-hidden="true"></div>
+      <div class="hero-bottom-fade" aria-hidden="true"></div>
 
-        <div class="hero-names-wrap">
-          <h2 class="hero-script-name" data-name="groomFirst">Siddharth</h2>
-          <span class="hero-amp">&amp;</span>
-          <h2 class="hero-script-name" data-name="brideFirst">Varsha</h2>
-        </div>
-
-        <div class="ornament-divider compact" aria-hidden="true">
-          <span class="hairline"></span>
-          <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
-          </svg>
-          <span class="hairline"></span>
-        </div>
-
-        <p class="hero-tagline" data-i18n="areGettingMarried">ARE GETTING MARRIED</p>
-
-        <div class="hero-date-lockup" aria-label="Wedding date: 16 February 2027">
-          <span class="date-month" data-i18n="febShort">FEB</span>
-          <span class="date-day" data-i18n="weddingDayNum">16</span>
-          <span class="date-year" data-i18n="weddingYearNum">2027</span>
-        </div>
-        <p class="hero-weekday" data-i18n="weddingWeekday">TUESDAY</p>
-
-        <div class="hero-actions">
-          <a href="#events" class="btn-soft" data-i18n="viewEvents">View Celebrations</a>
-          <a href="#rsvp" class="btn-outline" data-i18n="rsvpNow">Send Wishes &amp; RSVP</a>
-        </div>
+      <div class="hero-overlay-text reveal">
+        <p class="hero-eyebrow" data-i18n="saveTheDateUpper">|| श्री गणेशाय नमः ||</p>
+        <h2 class="hero-couple-title">
+          <span class="serif-part" data-name="groomFirst">Siddharth</span>
+          <span class="amp-part">&amp;</span>
+          <span class="script-part" data-name="brideFirst">Varsha</span>
+        </h2>
+        <p class="hero-subdate" data-i18n="heroSubDate">16 February 2027 • The Gajraj Palace</p>
       </div>
 
-      <a href="#countdown" class="scroll-cue" aria-label="Scroll to countdown">
+      <a href="#invitation" class="hero-scroll-pill" aria-label="Scroll to invitation">
         <span data-i18n="scrollDown">Scroll</span>
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M6 9l6 6 6-6" />
         </svg>
       </a>
     </section>
 
-    <!-- SECTION 2: Warm Blessing & Live Countdown -->
-    <section id="countdown" class="blessing-section section-pad">
-      <!-- Subtle Botanical Corner Flourishes -->
-      <svg class="corner-flourish top-left" viewBox="0 0 180 180" fill="none" aria-hidden="true">
-        <path d="M8 172C22 108 62 46 172 10" stroke="currentColor" stroke-width="1" opacity="0.45" />
-        <path d="M26 146C18 124 28 100 46 92C44 114 38 132 26 146Z" fill="currentColor" opacity="0.16" />
-        <path d="M58 104C52 78 68 56 90 50C86 74 74 92 58 104Z" fill="currentColor" opacity="0.14" />
-        <path d="M104 58C104 34 126 18 150 22C138 42 122 54 104 58Z" fill="currentColor" opacity="0.16" />
-        <circle cx="48" cy="88" r="5" fill="#d9949c" opacity="0.45" />
-        <circle cx="94" cy="48" r="6" fill="#d9949c" opacity="0.4" />
-        <circle cx="152" cy="20" r="4" fill="#d9949c" opacity="0.5" />
-      </svg>
-      <svg class="corner-flourish bottom-right" viewBox="0 0 180 180" fill="none" aria-hidden="true">
-        <path d="M8 172C22 108 62 46 172 10" stroke="currentColor" stroke-width="1" opacity="0.45" />
-        <path d="M26 146C18 124 28 100 46 92C44 114 38 132 26 146Z" fill="currentColor" opacity="0.16" />
-        <path d="M58 104C52 78 68 56 90 50C86 74 74 92 58 104Z" fill="currentColor" opacity="0.14" />
-        <path d="M104 58C104 34 126 18 150 22C138 42 122 54 104 58Z" fill="currentColor" opacity="0.16" />
-        <circle cx="48" cy="88" r="5" fill="#d9949c" opacity="0.45" />
-        <circle cx="94" cy="48" r="6" fill="#d9949c" opacity="0.4" />
-        <circle cx="152" cy="20" r="4" fill="#d9949c" opacity="0.5" />
-      </svg>
+    <!-- 2. "Our invitation" — Antique Gold Scroll Card -->
+    <section id="invitation" class="parchment-section scroll-section">
+      <div class="floral-sprig sprig-tl" aria-hidden="true"></div>
+      <div class="floral-sprig sprig-br" aria-hidden="true"></div>
 
-      <div class="container narrow reveal">
-        <p class="section-eyebrow" data-i18n="blessingEyebrow">WITH THE BLESSINGS OF OUR FAMILIES</p>
-        <h2 class="section-title" data-i18n="blessingTitle">Counting Down to Forever</h2>
-        <p class="blessing-copy" data-i18n="blessingCopy">
-          With joyful hearts and the warm blessings of our elders, we invite you to grace the wedding celebrations of
-          <strong>Siddharth Tandale</strong> &amp; <strong>Varsha Chate</strong>. Your presence and blessings mean the world to us.
-        </p>
-
-        <div class="countdown-grid" id="countdown-grid" aria-live="polite">
-          <div class="countdown-card">
-            <span class="cd-value" id="cd-days">00</span>
-            <span class="cd-label" data-i18n="days">Days</span>
-          </div>
-          <div class="countdown-card">
-            <span class="cd-value" id="cd-hours">00</span>
-            <span class="cd-label" data-i18n="hours">Hours</span>
-          </div>
-          <div class="countdown-card">
-            <span class="cd-value" id="cd-minutes">00</span>
-            <span class="cd-label" data-i18n="minutes">Minutes</span>
-          </div>
-          <div class="countdown-card">
-            <span class="cd-value" id="cd-seconds">00</span>
-            <span class="cd-label" data-i18n="seconds">Seconds</span>
-          </div>
-        </div>
-
-        <div class="calendar-strip">
-          <button type="button" class="btn-chip" data-ics="haldi">
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7">
-              <rect x="3" y="4" width="18" height="18" rx="3" />
-              <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
-            </svg>
-            <span data-i18n="saveHaldiCal">Save Haldi • 15 Feb</span>
-          </button>
-          <button type="button" class="btn-chip" data-ics="wedding">
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7">
-              <rect x="3" y="4" width="18" height="18" rx="3" />
-              <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
-            </svg>
-            <span data-i18n="saveWeddingCal">Save Wedding • 16 Feb</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 3: Floral Lake Arch Showcase (Inspired by Reference 2) -->
-    <section id="story-arch" class="arch-section">
-      <div class="arch-bg-layer" data-parallax="0.14">
-        <img src="assets/lake-floral-arch.jpg" alt="Stone archway overflowing with blush roses overlooking a tranquil mountain lake and gazebo" class="arch-bg-img" loading="lazy" />
-      </div>
-      <div class="arch-scrim" aria-hidden="true"></div>
-
-      <div class="arch-content reveal">
-        <p class="arch-eyebrow" data-i18n="theWeddingOf">THE WEDDING OF</p>
-        <h2 class="arch-names">
-          <span data-name="brideFirst">Varsha</span>
-          <span class="arch-amp">&amp;</span>
-          <span data-name="groomFirst">Siddharth</span>
+      <div class="section-inner reveal">
+        <h2 class="editorial-heading">
+          <span class="heading-serif" data-i18n="ourPrefix">Our</span>
+          <span class="heading-script" data-i18n="invitationWord">invitation</span>
         </h2>
 
-        <div class="arch-diamond-divider" aria-hidden="true">
-          <span class="arch-line"></span>
-          <span class="diamond-outer"><span class="diamond-inner"></span></span>
-          <span class="arch-line"></span>
-        </div>
-
-        <p class="arch-subtitle" data-i18n="archSubtitle">
-          Two hearts, two families, one timeless promise blooming together.
-        </p>
-
-        <div class="couple-plaques">
-          <div class="plaque-card">
-            <div class="couple-avatar" id="bride-avatar" aria-label="Bride profile photo spot">
-              <img id="bride-photo-img" class="avatar-img is-hidden" alt="Varsha Chate" loading="lazy" />
-              <div class="avatar-placeholder" id="bride-photo-placeholder">
-                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
-                  <circle cx="12" cy="8.5" r="4" />
-                  <path d="M5 20c1.4-4 4.2-6 7-6s5.6 2 7 6" stroke-linecap="round" />
-                </svg>
-                <span data-i18n="photoSoon">Photo Soon</span>
-              </div>
-            </div>
-            <span class="plaque-role" data-i18n="brideLabel">The Bride</span>
-            <h3 data-name="brideFullWithTitle">Varsha Chate</h3>
-            <p class="plaque-parent" data-i18n="brideFather">Daughter of Mr. Kisan Chate</p>
+        <div class="gold-scroll">
+          <div class="scroll-rod rod-top" aria-hidden="true">
+            <span class="rod-finial left"></span>
+            <span class="rod-bar"></span>
+            <span class="rod-finial right"></span>
           </div>
-          <span class="plaque-heart" aria-hidden="true">❀</span>
-          <div class="plaque-card">
-            <div class="couple-avatar" id="groom-avatar" aria-label="Groom profile photo spot">
-              <img id="groom-photo-img" class="avatar-img is-hidden" alt="Siddharth Tandale" loading="lazy" />
-              <div class="avatar-placeholder" id="groom-photo-placeholder">
-                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
-                  <circle cx="12" cy="8.5" r="4" />
-                  <path d="M5 20c1.4-4 4.2-6 7-6s5.6 2 7 6" stroke-linecap="round" />
-                </svg>
-                <span data-i18n="photoSoon">Photo Soon</span>
+
+          <div class="scroll-paper">
+            <p class="scroll-message" data-i18n="blessingCopy">
+              Join us at The Gajraj Palace for two joyful days of turmeric, music, and laughter. We would love your blessings as we begin our forever together.
+            </p>
+
+            <div class="scroll-divider" aria-hidden="true"></div>
+
+            <div class="scroll-couple-grid">
+              <div class="scroll-person">
+                <div class="mini-portrait">
+                  <img src="assets/bride.jpg" alt="Varsha Chate" class="portrait-bride" loading="lazy" />
+                </div>
+                <h3 class="person-first" data-name="brideFirst">Varsha</h3>
+                <p class="person-last" data-name="brideLast">CHATE</p>
+                <p class="person-rel" data-i18n="daughterOf">Daughter of</p>
+                <p class="person-parent" data-i18n="brideFatherName">Mr. Kisan Chate</p>
+              </div>
+
+              <span class="scroll-amp" aria-hidden="true">&amp;</span>
+
+              <div class="scroll-person">
+                <div class="mini-portrait">
+                  <img src="assets/groom.jpg" alt="Siddharth Tandale" class="portrait-groom" loading="lazy" />
+                </div>
+                <h3 class="person-first" data-name="groomFirst">Siddharth</h3>
+                <p class="person-last" data-name="groomLast">TANDALE</p>
+                <p class="person-rel" data-i18n="sonOf">Son of</p>
+                <p class="person-parent" data-i18n="groomFatherName">Mr. Sunil Tandale</p>
               </div>
             </div>
-            <span class="plaque-role" data-i18n="groomLabel">The Groom</span>
-            <h3 data-name="groomFullWithTitle">Siddharth Tandale</h3>
-            <p class="plaque-parent" data-i18n="groomFather">Son of Mr. Sunil Tandale</p>
+          </div>
+
+          <div class="scroll-rod rod-bottom" aria-hidden="true">
+            <span class="rod-finial left"></span>
+            <span class="rod-bar"></span>
+            <span class="rod-finial right"></span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3B: Our Journey & Engagement Moments (From Reference Board: 26 July 2026) -->
-    <section id="moments" class="moments-section section-pad">
-      <div class="container reveal">
-        <p class="section-eyebrow" data-i18n="momentsEyebrow">OUR JOURNEY TOGETHER</p>
-        <h2 class="section-title" data-i18n="momentsTitle">Engagement Memories</h2>
-        <p class="section-lead" data-i18n="momentsLead">
-          Glimpses from our joyful engagement celebration on 26 July 2026 as we step toward forever.
-        </p>
+    <!-- 3. "Save the date" — Arched Lake Calendar Card + Live Countdown -->
+    <section id="save-date" class="aqua-fade-section">
+      <div class="section-inner reveal">
+        <h2 class="editorial-heading">
+          <span class="heading-serif" data-i18n="savePrefix">Save</span>
+          <span class="heading-script" data-i18n="theDateWord">the date</span>
+        </h2>
 
-        <div class="journey-strip" aria-label="Wedding milestones">
-          <div class="milestone-item">
-            <span class="ms-dot" aria-hidden="true"></span>
-            <span class="ms-date" data-i18n="msEngDate">26 July 2026</span>
-            <strong data-i18n="msEngTitle">Engagement</strong>
+        <div class="arch-calendar-card">
+          <div class="cal-arch-photo">
+            <img src="assets/lake-floral-arch.jpg" alt="Tranquil lake palace view" loading="lazy" />
+            <div class="cal-arch-fade" aria-hidden="true"></div>
           </div>
-          <span class="ms-line" aria-hidden="true"></span>
-          <div class="milestone-item">
-            <span class="ms-dot" aria-hidden="true"></span>
-            <span class="ms-date" data-i18n="msHaldiDate">15 Feb 2027</span>
-            <strong data-i18n="msHaldiTitle">Haldi Ceremony</strong>
+
+          <div class="cal-wax-seal" aria-hidden="true">
+            <span>S&amp;V</span>
           </div>
-          <span class="ms-line" aria-hidden="true"></span>
-          <div class="milestone-item is-highlight">
-            <span class="ms-dot" aria-hidden="true"></span>
-            <span class="ms-date" data-i18n="msWedDate">16 Feb 2027</span>
-            <strong data-i18n="msWedTitle">Shubh Vivah</strong>
+
+          <div class="cal-body">
+            <h3 class="cal-month">
+              <span class="cal-month-script" data-i18n="febFull">February</span>
+              <span class="cal-year" data-i18n="weddingYearNum">2027</span>
+            </h3>
+
+            <div class="cal-weekdays" id="cal-weekdays">
+              <!-- Filled by script.js -->
+            </div>
+            <div class="cal-days" id="cal-days">
+              <!-- Filled by script.js (Feb 2027 starts Monday; 15 ringed, 16 pink heart!) -->
+            </div>
+            <p class="cal-legend">
+              <span><i class="dot-haldi"></i> <span data-i18n="legendHaldi">15 • Haldi</span></span>
+              <span><i class="dot-wedding">♥</i> <span data-i18n="legendWedding">16 • Shubh Vivah</span></span>
+            </p>
           </div>
         </div>
 
-        <div class="gallery-grid">
-          <figure class="gallery-card">
-            <button type="button" class="gallery-btn" data-lightbox="assets/couple-bouquet.jpg" data-caption="Engagement Celebration • 26 July 2026" aria-label="View couple photo with roses">
-              <img src="assets/couple-bouquet.jpg" alt="Varsha and Siddharth smiling together holding a pink rose bouquet at their engagement" class="gallery-img img-bouquet" loading="lazy" />
+        <div class="cal-links">
+          <button type="button" class="text-link-btn" data-ics="wedding" data-i18n="addToCalWedding">Add to calendar</button>
+          <span class="link-sep" aria-hidden="true">•</span>
+          <button type="button" class="text-link-btn" data-ics="haldi" data-i18n="addToCalHaldi">Save Haldi (15 Feb)</button>
+        </div>
+
+        <!-- Compact Live Countdown -->
+        <div class="mini-countdown" aria-live="polite">
+          <div class="mc-unit"><strong id="cd-days">00</strong><span data-i18n="days">Days</span></div>
+          <div class="mc-unit"><strong id="cd-hours">00</strong><span data-i18n="hours">Hours</span></div>
+          <div class="mc-unit"><strong id="cd-minutes">00</strong><span data-i18n="minutes">Minutes</span></div>
+          <div class="mc-unit"><strong id="cd-seconds">00</strong><span data-i18n="seconds">Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. "The celebrations" — Royal Teal Section with Interactive Curtain Jharokha Cards -->
+    <section id="celebrations" class="teal-section">
+      <div class="section-inner reveal">
+        <h2 class="editorial-heading heading-on-teal">
+          <span class="heading-serif" data-i18n="thePrefix">The</span>
+          <span class="heading-script" data-i18n="celebrationsWord">celebrations</span>
+        </h2>
+        <p class="teal-sub" data-i18n="tapCurtainHint">Tap the jeweled flower to lift each curtain</p>
+
+        <div id="jharokha-list" class="jharokha-list">
+          <!-- Populated dynamically from config.js via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. "Little moments" — Circular Antique-Gold Portrait Medallions -->
+    <section id="moments" class="moments-fade-section">
+      <div class="section-inner reveal">
+        <h2 class="editorial-heading">
+          <span class="heading-serif" data-i18n="littlePrefix">Little</span>
+          <span class="heading-script" data-i18n="momentsWord">moments</span>
+        </h2>
+
+        <div class="medallion-stack">
+          <figure class="medallion-item">
+            <button type="button" class="medallion-btn" data-lightbox="assets/bride.jpg" data-caption="Varsha Chate — The Bride" aria-label="View Varsha's portrait">
+              <span class="medallion-ring">
+                <img src="assets/bride.jpg" alt="Varsha Chate smiling in blush pink saree" class="portrait-bride" loading="lazy" />
+              </span>
+            </button>
+            <figcaption data-i18n="capBride">Varsha • Daughter of Mr. Kisan Chate</figcaption>
+          </figure>
+
+          <figure class="medallion-item">
+            <button type="button" class="medallion-btn" data-lightbox="assets/groom.jpg" data-caption="Siddharth Tandale — The Groom" aria-label="View Siddharth's portrait">
+              <span class="medallion-ring">
+                <img src="assets/groom.jpg" alt="Siddharth Tandale by the ocean" class="portrait-groom" loading="lazy" />
+              </span>
+            </button>
+            <figcaption data-i18n="capGroom">Siddharth • Son of Mr. Sunil Tandale</figcaption>
+          </figure>
+
+          <figure class="medallion-item">
+            <button type="button" class="medallion-btn" data-lightbox="assets/couple-bouquet.jpg" data-caption="Engagement Celebration • 26 July 2026" aria-label="View couple photo with roses">
+              <span class="medallion-ring">
+                <img src="assets/couple-bouquet.jpg" alt="Siddharth and Varsha holding pink roses at their engagement" class="pos-bouquet" loading="lazy" />
+              </span>
             </button>
             <figcaption data-i18n="capBouquet">Forever begins with a yes • 26 July 2026</figcaption>
           </figure>
-          <figure class="gallery-card">
-            <button type="button" class="gallery-btn" data-lightbox="assets/couple-pillar.jpg" data-caption="Siddharth &amp; Varsha • साक्षगंध" aria-label="View couple portrait at engagement">
-              <img src="assets/couple-pillar.jpg" alt="Varsha and Siddharth posing together beside a classic white pillar" class="gallery-img img-pillar" loading="lazy" />
+
+          <figure class="medallion-item">
+            <button type="button" class="medallion-btn" data-lightbox="assets/couple-pillar.jpg" data-caption="Siddharth &amp; Varsha • साक्षगंध" aria-label="View couple portrait beside pillar">
+              <span class="medallion-ring">
+                <img src="assets/couple-pillar.jpg" alt="Siddharth and Varsha standing beside a classic white pillar" class="pos-pillar" loading="lazy" />
+              </span>
             </button>
             <figcaption data-i18n="capPillar">Two souls, one timeless promise</figcaption>
           </figure>
@@ -295,133 +349,139 @@
       </div>
     </section>
 
-    <!-- SECTION 4: Wedding Celebrations (Haldi & Shubh Vivah) -->
-    <section id="events" class="events-section section-pad">
-      <div class="container reveal">
-        <p class="section-eyebrow" data-i18n="eventsEyebrow">CELEBRATIONS &amp; SCHEDULE</p>
-        <h2 class="section-title" data-i18n="eventsTitle">Wedding Events</h2>
-        <p class="section-lead" data-i18n="eventsLead">
-          Mark your calendars for two unforgettable days of colour, tradition, laughter, and love.
+    <!-- 6. Venue Highlight — The Gajraj Palace -->
+    <section id="venue" class="parchment-section venue-wrap">
+      <div class="section-inner reveal">
+        <div class="venue-photo-frame">
+          <img src="assets/gajraj-palace.jpg" alt="The Gajraj Palace at night" loading="lazy" />
+        </div>
+        <h3 class="venue-name" id="venue-status">The Gajraj Palace</h3>
+        <p class="venue-address" id="venue-desc">
+          Ausa Ring Rd, near Podar School, Khadgaon, Maharashtra 413531
         </p>
 
-        <div id="events-grid" class="events-grid">
-          <!-- Populated cleanly from config.js via script.js -->
+        <div class="venue-cta-row">
+          <a id="venue-map-btn" class="btn-teal" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="openMaps">Open in Google Maps</span>
+          </a>
+          <button type="button" id="share-wa-btn" class="btn-ghost-teal" data-i18n="shareWhatsApp">Share on WhatsApp</button>
+          <button type="button" id="copy-link-btn" class="text-link-btn" data-i18n="copyInvite">Copy invitation link</button>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: Venue Placeholder & Easy Sharing -->
-    <section id="venue" class="venue-section section-pad">
-      <div class="container narrow reveal">
-        <div class="venue-card">
-          <div class="venue-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.4">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
-          </div>
-          <p class="section-eyebrow" data-i18n="venueEyebrow">THE CELEBRATION VENUE</p>
-          <h2 class="venue-title" id="venue-status">The Gajraj Palace</h2>
-          <p class="venue-desc" id="venue-desc">
-            Ausa Ring Rd, near Podar School, Khadgaon, Maharashtra 413531
-          </p>
+    <!-- 7. "Your reply" — Teal & Cream Airmail Envelope RSVP Card -->
+    <section id="rsvp" class="parchment-section rsvp-wrap">
+      <div class="floral-sprig sprig-tl" aria-hidden="true"></div>
+      <div class="section-inner reveal">
+        <h2 class="editorial-heading">
+          <span class="heading-serif" data-i18n="yourPrefix">Your</span>
+          <span class="heading-script" data-i18n="replyWord">reply</span>
+        </h2>
+        <p class="rsvp-deadline" data-i18n="replySubtitle">We would be honoured by your presence and blessings</p>
 
-          <div class="venue-meta-row">
-            <span class="badge-pill" data-i18n="haldiBadge">Haldi: 15 Feb 2027</span>
-            <span class="badge-pill" data-i18n="weddingBadge">Wedding: 16 Feb 2027</span>
-          </div>
-
-          <div class="venue-actions">
-            <a id="venue-map-btn" class="btn-primary is-hidden" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="openMaps">Open in Google Maps</span>
-            </a>
-            <button type="button" id="copy-link-btn" class="btn-soft">
-              <span data-i18n="copyInvite">Copy Invitation Link</span>
-            </button>
-            <button type="button" id="share-wa-btn" class="btn-outline-dark">
-              <span data-i18n="shareWhatsApp">Share on WhatsApp</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 6: RSVP & Blessings Wall -->
-    <section id="rsvp" class="rsvp-section section-pad">
-      <div class="container reveal">
-        <div class="rsvp-layout">
-          <div class="rsvp-form-card">
-            <p class="section-eyebrow" data-i18n="rsvpEyebrow">KINDLY RESPOND</p>
-            <h2 class="section-title align-left" data-i18n="rsvpTitle">RSVP &amp; Blessings</h2>
-            <p class="rsvp-note" data-i18n="rsvpSubtitle">
-              Let us know you'll be celebrating with us, and leave a warm blessing for Siddharth &amp; Varsha.
-            </p>
-
-            <form id="rsvp-form" novalidate>
-              <div class="field">
-                <label for="guest-name" data-i18n="labelName">Your Full Name</label>
-                <input type="text" id="guest-name" name="name" required placeholder="e.g. Rohan Deshmukh &amp; Family" />
-              </div>
-
-              <div class="field-row">
-                <div class="field">
-                  <label for="guest-count" data-i18n="labelGuests">Guests</label>
-                  <select id="guest-count" name="guests">
-                    <option value="1">1</option>
-                    <option value="2" selected>2</option>
-                    <option value="3">3</option>
-                    <option value="4">4</option>
-                    <option value="5+">5+</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <label for="guest-attending" data-i18n="labelEvents">Attending</label>
-                  <select id="guest-attending" name="attending">
-                    <option value="Both Haldi & Wedding" data-i18n="optBoth">Both Haldi &amp; Wedding</option>
-                    <option value="Wedding Ceremony (16 Feb)" data-i18n="optWedding">Wedding (16 Feb)</option>
-                    <option value="Haldi Ceremony (15 Feb)" data-i18n="optHaldi">Haldi (15 Feb)</option>
-                    <option value="Sending Blessings from Afar" data-i18n="optBlessings">Sending Blessings</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="field">
-                <label for="guest-wish" data-i18n="labelWish">Blessings / Message</label>
-                <textarea id="guest-wish" name="wish" rows="3" placeholder="Wishing you a lifetime of happiness together..."></textarea>
-              </div>
-
-              <button type="submit" class="btn-primary full-width">
-                <span data-i18n="submitRsvp">Send RSVP &amp; Blessings</span>
-              </button>
-            </form>
+        <div class="airmail-envelope">
+          <div class="envelope-flap" aria-hidden="true">
+            <span class="flap-seal">
+              <svg viewBox="0 0 80 80" width="44" height="44">
+                <g fill="#f09bb4" stroke="#b98a3f" stroke-width="2">
+                  <ellipse cx="40" cy="18" rx="9" ry="15" />
+                  <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(60 40 40)" />
+                  <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(120 40 40)" />
+                  <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(180 40 40)" />
+                  <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(240 40 40)" />
+                  <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(300 40 40)" />
+                </g>
+                <circle cx="40" cy="40" r="11" fill="#c9234d" stroke="#e4bc72" stroke-width="2.5" />
+              </svg>
+            </span>
           </div>
 
-          <div class="wishes-panel">
-            <div class="wishes-header">
-              <p class="section-eyebrow" data-i18n="wishesEyebrow">WALL OF LOVE</p>
-              <h3 class="wishes-title" data-i18n="wishesTitle">Warm Wishes</h3>
+          <form id="rsvp-form" class="envelope-body" novalidate>
+            <div class="env-field">
+              <label for="guest-name" data-i18n="labelName">Your Full Name</label>
+              <input type="text" id="guest-name" name="name" required placeholder="e.g. Rohan Deshmukh &amp; Family" />
             </div>
-            <div id="wishes-list" class="wishes-list" aria-live="polite">
-              <!-- Populated from localStorage + tasteful seeded wishes -->
+
+            <div class="env-field">
+              <label for="guest-count" data-i18n="labelGuests">Number of Guests</label>
+              <select id="guest-count" name="guests">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5+">5+</option>
+              </select>
             </div>
-          </div>
+
+            <fieldset class="env-events">
+              <legend data-i18n="labelEvents">Attending</legend>
+              <label class="env-check">
+                <input type="checkbox" name="eventChoice" value="Haldi (15 Feb)" checked />
+                <span>
+                  <strong data-i18n="chkHaldi">Haldi</strong>
+                  <small data-i18n="chkHaldiDate">15 Feb 2027</small>
+                </span>
+              </label>
+              <label class="env-check">
+                <input type="checkbox" name="eventChoice" value="Shubh Vivah (16 Feb)" checked />
+                <span>
+                  <strong data-i18n="chkWedding">Shubh Vivah</strong>
+                  <small data-i18n="chkWeddingDate">16 Feb 2027</small>
+                </span>
+              </label>
+            </fieldset>
+
+            <div class="env-field">
+              <label for="guest-wish" data-i18n="labelWish">A wish for us (optional)</label>
+              <textarea id="guest-wish" name="wish" rows="2" placeholder="Wishing you a lifetime of happiness together..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-teal btn-env-submit" data-i18n="submitRsvp">Send reply</button>
+          </form>
+
+          <div class="airmail-stripe" aria-hidden="true"></div>
+        </div>
+
+        <!-- Warm Wishes List -->
+        <div class="wishes-block">
+          <h3 class="wishes-heading" data-i18n="wishesTitle">Warm Wishes</h3>
+          <div id="wishes-list" class="wishes-list" aria-live="polite"></div>
         </div>
       </div>
     </section>
+
+    <!-- 8. Closing Floral Arch Footer -->
+    <footer class="closing-footer">
+      <div class="closing-content">
+        <div class="closing-lotus" aria-hidden="true">
+          <svg viewBox="0 0 80 80" width="46" height="46">
+            <g fill="#df829d" stroke="#c09346" stroke-width="1.8">
+              <ellipse cx="40" cy="18" rx="9" ry="15" />
+              <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(45 40 40)" />
+              <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(90 40 40)" />
+              <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(135 40 40)" />
+              <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(180 40 40)" />
+              <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(225 40 40)" />
+              <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(270 40 40)" />
+              <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(315 40 40)" />
+            </g>
+            <circle cx="40" cy="40" r="10" fill="#a81d45" stroke="#e4bc72" stroke-width="2" />
+          </svg>
+        </div>
+
+        <p class="closing-line" data-i18n="footerClosing">With love &amp; blessings.</p>
+        <p class="closing-names">
+          <span class="serif-part" data-name="groomFirst">Siddharth</span>
+          <span class="amp-part">&amp;</span>
+          <span class="script-part" data-name="brideFirst">Varsha</span>
+        </p>
+        <p class="closing-hashtag" id="wedding-hashtag">#SiddharthWedsVarsha</p>
+        <a href="#hero" class="text-link-btn" data-i18n="backToTop">Back to the beginning</a>
+      </div>
+      <img src="assets/door-arch-frame.jpg" alt="" class="closing-floral-bg" aria-hidden="true" />
+    </footer>
   </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-monogram">S <span>&amp;</span> V</div>
-      <p class="footer-names">
-        <span data-name="groomFull">Siddharth Tandale</span> &amp; <span data-name="brideFull">Varsha Chate</span>
-      </p>
-      <p class="footer-date" data-i18n="footerDate">15–16 February 2027 • The Gajraj Palace, Khadgaon</p>
-      <p class="footer-marathi" data-i18n="footerClosing">आपलीच उपस्थिती, हाच आमचा आशीर्वाद</p>
-      <p class="footer-tag" id="wedding-hashtag">#SiddharthWedsVarsha</p>
-    </div>
-  </footer>
 
   <!-- Thank-you Dialog -->
   <dialog id="rsvp-dialog" class="rsvp-dialog">
@@ -430,10 +490,10 @@
       <h3 data-i18n="dialogTitle">Thank You for Your Blessings!</h3>
       <p id="dialog-summary">We can't wait to celebrate with you on 15 &amp; 16 February 2027.</p>
       <div class="dialog-actions">
-        <a id="dialog-wa-btn" class="btn-primary is-hidden" target="_blank" rel="noopener noreferrer">
+        <a id="dialog-wa-btn" class="btn-teal is-hidden" target="_blank" rel="noopener noreferrer">
           <span data-i18n="sendViaWa">Confirm on WhatsApp</span>
         </a>
-        <button type="button" id="close-dialog-btn" class="btn-soft" data-i18n="closeBtn">Close</button>
+        <button type="button" id="close-dialog-btn" class="btn-ghost-teal" data-i18n="closeBtn">Close</button>
       </div>
     </div>
   </dialog>
@@ -445,7 +505,6 @@
     <p id="lightbox-caption"></p>
   </dialog>
 
-  <!-- Subtle Toast Feedback -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="config.js"></script>

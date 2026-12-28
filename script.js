@@ -6,79 +6,70 @@
 
   const I18N = {
     en: {
-      ganesh: "|| श्री गणेशाय नमः ||",
-      introKicker: "You Are Cordially Invited",
-      introDate: "15 & 16 February 2027",
-      openInvite: "Open Invitation",
-      saveTheDate: "SAVE THE DATE",
-      areGettingMarried: "ARE GETTING MARRIED",
-      febShort: "FEB",
-      weddingDayNum: "16",
-      weddingYearNum: "2027",
-      weddingWeekday: "TUESDAY",
-      viewEvents: "View Celebrations",
-      rsvpNow: "Send Wishes & RSVP",
+      shubhVivah: "शुभ विवाह",
+      doorMeta: "15–16 February 2027 • Khadgaon",
+      turnFlower: "Turn the flower",
+      skipOpening: "Skip opening",
+      saveTheDateUpper: "|| श्री गणेशाय नमः ||",
+      heroSubDate: "16 February 2027 • The Gajraj Palace",
       scrollDown: "Scroll",
-      blessingEyebrow: "WITH THE BLESSINGS OF OUR FAMILIES",
-      blessingTitle: "Counting Down to Forever",
+      navHome: "Home",
+      navInvite: "Our Invitation",
+      navDate: "Save the Date",
+      navEvents: "The Celebrations",
+      navMoments: "Little Moments",
+      navVenue: "Venue",
+      navRsvp: "Your Reply",
+      ourPrefix: "Our",
+      invitationWord: "invitation",
       blessingCopy:
-        "With joyful hearts and the warm blessings of our elders, we invite you to grace the wedding celebrations of <strong>Siddharth Tandale</strong> &amp; <strong>Varsha Chate</strong>. Your presence and blessings mean the world to us.",
+        "Join us at The Gajraj Palace for two joyful days of turmeric, music, and laughter. We would love your blessings as we begin our forever together.",
+      daughterOf: "Daughter of",
+      sonOf: "Son of",
+      brideFatherName: "Mr. Kisan Chate",
+      groomFatherName: "Mr. Sunil Tandale",
+      savePrefix: "Save",
+      theDateWord: "the date",
+      febFull: "February",
+      weddingYearNum: "2027",
+      legendHaldi: "15 • Haldi",
+      legendWedding: "16 • Shubh Vivah",
+      addToCalWedding: "Add to calendar",
+      addToCalHaldi: "Save Haldi (15 Feb)",
       days: "Days",
       hours: "Hours",
       minutes: "Minutes",
       seconds: "Seconds",
-      saveHaldiCal: "Save Haldi • 15 Feb",
-      saveWeddingCal: "Save Wedding • 16 Feb",
-      theWeddingOf: "THE WEDDING OF",
-      archSubtitle: "Two hearts, two families, one timeless promise blooming together.",
-      brideLabel: "The Bride",
-      groomLabel: "The Groom",
-      brideFather: "Daughter of Mr. Kisan Chate",
-      groomFather: "Son of Mr. Sunil Tandale",
-      photoSoon: "Photo Soon",
-      momentsEyebrow: "OUR JOURNEY TOGETHER",
-      momentsTitle: "Engagement Memories",
-      momentsLead: "Glimpses from our joyful engagement celebration on 26 July 2026 as we step toward forever.",
-      msEngDate: "26 July 2026",
-      msEngTitle: "Engagement",
-      msHaldiDate: "15 Feb 2027",
-      msHaldiTitle: "Haldi Ceremony",
-      msWedDate: "16 Feb 2027",
-      msWedTitle: "Shubh Vivah",
+      thePrefix: "The",
+      celebrationsWord: "celebrations",
+      tapCurtainHint: "Tap the jeweled flower to lift each curtain",
+      tapToReveal: "Tap to reveal",
+      addToCal: "Add to calendar",
+      openMap: "Open map",
+      littlePrefix: "Little",
+      momentsWord: "moments",
+      capBride: "Varsha • Daughter of Mr. Kisan Chate",
+      capGroom: "Siddharth • Son of Mr. Sunil Tandale",
       capBouquet: "Forever begins with a yes • 26 July 2026",
       capPillar: "Two souls, one timeless promise",
-      eventsEyebrow: "CELEBRATIONS & SCHEDULE",
-      eventsTitle: "Wedding Events",
-      eventsLead:
-        "Mark your calendars for two unforgettable days of colour, tradition, laughter, and love.",
-      lblDate: "Date",
-      lblTime: "Time",
-      lblVenue: "Venue",
-      addToCal: "Add to Calendar",
-      directions: "Open Map",
-      venueEyebrow: "THE CELEBRATION VENUE",
-      haldiBadge: "Haldi: 15 Feb 2027",
-      weddingBadge: "Wedding: 16 Feb 2027",
       openMaps: "Open in Google Maps",
-      copyInvite: "Copy Invitation Link",
       shareWhatsApp: "Share on WhatsApp",
-      rsvpEyebrow: "KINDLY RESPOND",
-      rsvpTitle: "RSVP & Blessings",
-      rsvpSubtitle:
-        "Let us know you'll be celebrating with us, and leave a warm blessing for Siddharth & Varsha.",
+      copyInvite: "Copy invitation link",
+      yourPrefix: "Your",
+      replyWord: "reply",
+      replySubtitle: "We would be honoured by your presence and blessings",
       labelName: "Your Full Name",
-      labelGuests: "Guests",
+      labelGuests: "Number of Guests",
       labelEvents: "Attending",
-      labelWish: "Blessings / Message",
-      optBoth: "Both Haldi & Wedding",
-      optWedding: "Wedding (16 Feb)",
-      optHaldi: "Haldi (15 Feb)",
-      optBlessings: "Sending Blessings",
-      submitRsvp: "Send RSVP & Blessings",
-      wishesEyebrow: "WALL OF LOVE",
+      chkHaldi: "Haldi",
+      chkHaldiDate: "15 Feb 2027",
+      chkWedding: "Shubh Vivah",
+      chkWeddingDate: "16 Feb 2027",
+      labelWish: "A wish for us (optional)",
+      submitRsvp: "Send reply",
       wishesTitle: "Warm Wishes",
-      footerDate: "15–16 February 2027 • The Gajraj Palace, Khadgaon",
-      footerClosing: "आपलीच उपस्थिती, हाच आमचा आशीर्वाद",
+      footerClosing: "With love & blessings.",
+      backToTop: "Back to the beginning",
       dialogTitle: "Thank You for Your Blessings!",
       sendViaWa: "Confirm on WhatsApp",
       closeBtn: "Close",
@@ -89,79 +80,70 @@
       phWish: "Wishing you a lifetime of happiness together...",
     },
     mr: {
-      ganesh: "|| श्री गणेशाय नमः ||",
-      introKicker: "सस्नेह निमंत्रण",
-      introDate: "१५ व १६ फेब्रुवारी २०२७",
-      openInvite: "निमंत्रण उघडा",
-      saveTheDate: "शुभ तारखा जपून ठेवा",
-      areGettingMarried: "शुभ विवाह सोहळा",
-      febShort: "फेब्रुवारी",
-      weddingDayNum: "१६",
-      weddingYearNum: "२०२७",
-      weddingWeekday: "मंगळवार",
-      viewEvents: "समारंभ वेळापत्रक",
-      rsvpNow: "शुभेच्छा व प्रतिसाद",
+      shubhVivah: "शुभ विवाह",
+      doorMeta: "१५–१६ फेब्रुवारी २०२७ • खडगाव",
+      turnFlower: "फूल फिरवा",
+      skipOpening: "पुढे जा",
+      saveTheDateUpper: "|| श्री गणेशाय नमः ||",
+      heroSubDate: "१६ फेब्रुवारी २०२७ • द गजराज पॅलेस",
       scrollDown: "खाली पहा",
-      blessingEyebrow: "वडीलधाऱ्यांच्या आशीर्वादाने",
-      blessingTitle: "शुभ क्षणांची आतुरता",
+      navHome: "मुख्य पृष्ठ",
+      navInvite: "आमचे निमंत्रण",
+      navDate: "शुभ तारखा",
+      navEvents: "समारंभ",
+      navMoments: "आठवणी",
+      navVenue: "स्थळ",
+      navRsvp: "आपला प्रतिसाद",
+      ourPrefix: "आमचे",
+      invitationWord: "निमंत्रण",
       blessingCopy:
-        "आमच्या घरच्या आनंदोत्सवात आपल्याला सस्नेह निमंत्रण! <strong>सिद्धार्थ तांदळे</strong> आणि <strong>वर्षा चाटे</strong> यांच्या शुभ विवाह सोहळ्यास आपली उपस्थिती व आशीर्वाद हेच आमचे खरे भाग्य आहे.",
+        "द गजराज पॅलेस येथे हळदीच्या रंगात, संगीतात आणि आनंदात सहभागी होण्यासाठी सस्नेह निमंत्रण! आपल्या उपस्थिती व आशीर्वादांची आम्हाला आतुरता आहे.",
+      daughterOf: "सुकन्या",
+      sonOf: "सुपुत्र",
+      brideFatherName: "श्री. किसन चाटे",
+      groomFatherName: "श्री. सुनील तांदळे",
+      savePrefix: "शुभ",
+      theDateWord: "तारखा",
+      febFull: "फेब्रुवारी",
+      weddingYearNum: "२०२७",
+      legendHaldi: "१५ • हळद",
+      legendWedding: "१६ • शुभ विवाह",
+      addToCalWedding: "कॅलेंडरमध्ये जोडा",
+      addToCalHaldi: "हळद सेव्ह करा (१५ फेब्रु.)",
       days: "दिवस",
       hours: "तास",
       minutes: "मिनिटे",
       seconds: "सेकंद",
-      saveHaldiCal: "हळद सेव्ह करा • १५ फेब्रु.",
-      saveWeddingCal: "विवाह सेव्ह करा • १६ फेब्रु.",
-      theWeddingOf: "शुभ विवाह सोहळा",
-      archSubtitle: "दोन मने, दोन कुटुंबे आणि एका सुंदर आयुष्याची नवी सुरुवात.",
-      brideLabel: "वधू",
-      groomLabel: "वर",
-      brideFather: "सुकन्या: श्री. किसन चाटे",
-      groomFather: "सुपुत्र: श्री. सुनील तांदळे",
-      photoSoon: "फोटो लवकरच",
-      momentsEyebrow: "आमचा सुंदर प्रवास",
-      momentsTitle: "साक्षगंध सोहळ्याच्या आठवणी",
-      momentsLead: "२६ जुलै २०२६ रोजी झालेल्या साक्षगंध समारंभातील काही खास आणि अविस्मरणीय क्षण.",
-      msEngDate: "२६ जुलै २०२६",
-      msEngTitle: "साक्षगंध सोहळा",
-      msHaldiDate: "१५ फेब्रुवारी २०२७",
-      msHaldiTitle: "हळद समारंभ",
-      msWedDate: "१६ फेब्रुवारी २०२७",
-      msWedTitle: "शुभ विवाह",
+      thePrefix: "शुभ",
+      celebrationsWord: "समारंभ",
+      tapCurtainHint: "प्रत्येक पडदा उघडण्यासाठी फुलावर क्लिक करा",
+      tapToReveal: "उघडण्यासाठी टॅप करा",
+      addToCal: "कॅलेंडरमध्ये जोडा",
+      openMap: "नकाशा पहा",
+      littlePrefix: "खास",
+      momentsWord: "आठवणी",
+      capBride: "वर्षा • सुकन्या श्री. किसन चाटे",
+      capGroom: "सिद्धार्थ • सुपुत्र श्री. सुनील तांदळे",
       capBouquet: "नव्या आयुष्याची गोड सुरुवात • २६ जुलै २०२६",
       capPillar: "दोन मने, एक अतुट वचन",
-      eventsEyebrow: "कार्यक्रमांची रूपरेषा",
-      eventsTitle: "विवाह समारंभ",
-      eventsLead:
-        "हळदीच्या रंगात आणि शुभ विवाहाच्या मंगलाष्टकांत सहभागी होण्यासाठी या दोन सुंदर दिवसांची नोंद ठेवा.",
-      lblDate: "दिनांक",
-      lblTime: "वेळ",
-      lblVenue: "स्थळ",
-      addToCal: "कॅलेंडरमध्ये जोडा",
-      directions: "नकाशा पहा",
-      venueEyebrow: "विवाह स्थळ",
-      haldiBadge: "हळद: १५ फेब्रुवारी २०२७",
-      weddingBadge: "विवाह: १६ फेब्रुवारी २०२७",
       openMaps: "गुगल मॅप उघडा",
-      copyInvite: "निमंत्रण लिंक कॉपी करा",
       shareWhatsApp: "व्हॉट्सॲपवर शेअर करा",
-      rsvpEyebrow: "आपला प्रतिसाद",
-      rsvpTitle: "उपस्थिती व शुभेच्छा",
-      rsvpSubtitle:
-        "आपल्या उपस्थितीची नोंद करा आणि सिद्धार्थ व वर्षा यांना आपल्या शुभाशीर्वादांचा वर्षाव करा.",
+      copyInvite: "निमंत्रण लिंक कॉपी करा",
+      yourPrefix: "आपला",
+      replyWord: "प्रतिसाद",
+      replySubtitle: "आपल्या उपस्थिती व आशीर्वादांसाठी मनापासून स्वागत",
       labelName: "आपले पूर्ण नाव",
       labelGuests: "पाहुणे संख्या",
       labelEvents: "उपस्थिती",
-      labelWish: "शुभेच्छा / संदेश",
-      optBoth: "हळद व विवाह दोन्ही",
-      optWedding: "शुभ विवाह (१६ फेब्रु.)",
-      optHaldi: "हळद समारंभ (१५ फेब्रु.)",
-      optBlessings: "शुभेच्छा पाठवत आहे",
-      submitRsvp: "शुभेच्छा व प्रतिसाद पाठवा",
-      wishesEyebrow: "शुभेच्छा संदेश",
+      chkHaldi: "हळद समारंभ",
+      chkHaldiDate: "१५ फेब्रु. २०२७",
+      chkWedding: "शुभ विवाह",
+      chkWeddingDate: "१६ फेब्रु. २०२७",
+      labelWish: "शुभेच्छा संदेश (ऐच्छिक)",
+      submitRsvp: "प्रतिसाद पाठवा",
       wishesTitle: "मनापासून शुभेच्छा",
-      footerDate: "१५–१६ फेब्रुवारी २०२७ • द गजराज पॅलेस, खडगाव",
-      footerClosing: "आपलीच उपस्थिती, हाच आमचा आशीर्वाद",
+      footerClosing: "आपलीच उपस्थिती, हाच आमचा आशीर्वाद.",
+      backToTop: "पुन्हा सुरुवातीला जा",
       dialogTitle: "आपल्या शुभेच्छांसाठी मनःपूर्वक धन्यवाद!",
       sendViaWa: "व्हॉट्सॲपवर कळवा",
       closeBtn: "बंद करा",
@@ -179,6 +161,8 @@
   let musicPlaying = false;
   let chimeTimer = null;
   let audioEl = null;
+  let fadeTimer = null;
+  const TARGET_MUSIC_VOLUME = 0.16;
 
   const defaultWishes = [
     {
@@ -217,16 +201,9 @@
     const dict = I18N[lang];
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.dataset.i18n;
-      if (dict[key] !== undefined) {
-        if (key === "blessingCopy") {
-          el.innerHTML = dict[key];
-        } else {
-          el.textContent = dict[key];
-        }
-      }
+      if (dict[key] !== undefined) el.textContent = dict[key];
     });
 
-    // Update couple names from config
     const isMr = lang === "mr";
     document.querySelectorAll('[data-name="groomFirst"]').forEach((el) => {
       el.textContent = isMr ? CFG.groom.firstNameMr : CFG.groom.firstName;
@@ -234,68 +211,91 @@
     document.querySelectorAll('[data-name="brideFirst"]').forEach((el) => {
       el.textContent = isMr ? CFG.bride.firstNameMr : CFG.bride.firstName;
     });
-    document.querySelectorAll('[data-name="groomFull"]').forEach((el) => {
-      el.textContent = isMr ? CFG.groom.fullNameMr : CFG.groom.fullName;
+    document.querySelectorAll('[data-name="groomLast"]').forEach((el) => {
+      el.textContent = isMr ? CFG.groom.lastNameMr : CFG.groom.lastName.toUpperCase();
     });
-    document.querySelectorAll('[data-name="brideFull"]').forEach((el) => {
-      el.textContent = isMr ? CFG.bride.fullNameMr : CFG.bride.fullName;
-    });
-    document.querySelectorAll('[data-name="groomFullWithTitle"]').forEach((el) => {
-      el.textContent = isMr ? `${CFG.groom.titleMr} ${CFG.groom.fullNameMr}` : CFG.groom.fullName;
-    });
-    document.querySelectorAll('[data-name="brideFullWithTitle"]').forEach((el) => {
-      el.textContent = isMr ? `${CFG.bride.titleMr} ${CFG.bride.fullNameMr}` : CFG.bride.fullName;
+    document.querySelectorAll('[data-name="brideLast"]').forEach((el) => {
+      el.textContent = isMr ? CFG.bride.lastNameMr : CFG.bride.lastName.toUpperCase();
     });
 
-    // Update optional profile photos from config
-    const applyAvatar = (imgId, phId, src) => {
-      const img = document.getElementById(imgId);
-      const ph = document.getElementById(phId);
-      if (!img || !ph) return;
-      if (src) {
-        img.src = src;
-        img.classList.remove("is-hidden");
-        ph.classList.add("is-hidden");
-      } else {
-        img.classList.add("is-hidden");
-        ph.classList.remove("is-hidden");
-      }
-    };
-    applyAvatar("groom-photo-img", "groom-photo-placeholder", CFG.groom.photo);
-    applyAvatar("bride-photo-img", "bride-photo-placeholder", CFG.bride.photo);
-
-    // Update venue card
     const venueStatus = document.getElementById("venue-status");
     const venueDesc = document.getElementById("venue-desc");
     const venueMapBtn = document.getElementById("venue-map-btn");
     if (venueStatus) venueStatus.textContent = isMr ? CFG.venueNote.statusMr : CFG.venueNote.statusEn;
     if (venueDesc) venueDesc.textContent = isMr ? CFG.venueNote.descriptionMr : CFG.venueNote.descriptionEn;
-    if (venueMapBtn) {
-      if (CFG.venueNote.mapUrl) {
-        venueMapBtn.href = CFG.venueNote.mapUrl;
-        venueMapBtn.classList.remove("is-hidden");
-      } else {
-        venueMapBtn.classList.add("is-hidden");
-      }
+    if (venueMapBtn && CFG.venueNote.mapUrl) {
+      venueMapBtn.href = CFG.venueNote.mapUrl;
+      venueMapBtn.classList.remove("is-hidden");
     }
 
-    // Update RSVP placeholders for current language
     const nameInput = document.getElementById("guest-name");
     const wishInput = document.getElementById("guest-wish");
     if (nameInput) nameInput.placeholder = dict.phName;
     if (wishInput) wishInput.placeholder = dict.phWish;
 
-    renderEvents();
+    renderCalendar();
+    renderJharokhas();
   }
 
-  /* ---------------- Events Cards ---------------- */
-  function renderEvents() {
-    const grid = document.getElementById("events-grid");
-    if (!grid) return;
+  /* ---------------- February 2027 Calendar ---------------- */
+  function renderCalendar() {
+    const wdEl = document.getElementById("cal-weekdays");
+    const daysEl = document.getElementById("cal-days");
+    if (!wdEl || !daysEl) return;
+
+    const weekdays =
+      currentLang === "mr"
+        ? ["र", "सो", "मं", "बु", "गु", "शु", "श"]
+        : ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
+    wdEl.innerHTML = weekdays.map((d) => `<span>${d}</span>`).join("");
+
+    // Feb 1, 2027 is Monday (column index 1 when Sunday is 0)
+    const cells = ['<span></span>'];
+    const marathiDigits = ["०", "१", "२", "३", "४", "५", "६", "७", "८", "९"];
+    const toLocalNum = (n) =>
+      currentLang === "mr"
+        ? String(n).replace(/\d/g, (d) => marathiDigits[Number(d)])
+        : String(n);
+
+    for (let day = 1; day <= 28; day++) {
+      const cls =
+        day === 15 ? "cal-day is-haldi" : day === 16 ? "cal-day is-wedding" : "cal-day";
+      cells.push(`<span class="${cls}">${toLocalNum(day)}</span>`);
+    }
+    daysEl.innerHTML = cells.join("");
+  }
+
+  /* ---------------- Interactive Jharokha Curtain Cards ---------------- */
+  const openCurtains = new Set();
+
+  function renderJharokhas() {
+    const container = document.getElementById("jharokha-list");
+    if (!container) return;
+
     const isMr = currentLang === "mr";
     const dict = I18N[currentLang];
 
-    grid.innerHTML = CFG.events
+    const lotusSvg = `
+      <svg viewBox="0 0 80 80" width="54" height="54" aria-hidden="true">
+        <g fill="#f5b3c6" stroke="#b98a3f" stroke-width="2">
+          <ellipse cx="40" cy="18" rx="9" ry="15" />
+          <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(45 40 40)" />
+          <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(90 40 40)" />
+          <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(135 40 40)" />
+          <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(180 40 40)" />
+          <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(225 40 40)" />
+          <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(270 40 40)" />
+          <ellipse cx="40" cy="18" rx="9" ry="15" transform="rotate(315 40 40)" />
+        </g>
+        <circle cx="40" cy="40" r="12" fill="#c31e49" stroke="#e8c37a" stroke-width="2.5" />
+      </svg>`;
+
+    const iconFor = (id) =>
+      id === "haldi"
+        ? `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1" stroke-linecap="round"/></svg>`
+        : `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-9-9.5C1.8 8 4 5 7.2 5c2 0 3.7 1.2 4.8 3 1.1-1.8 2.8-3 4.8-3C20 5 22.2 8 21 11.5 19 16.5 12 21 12 21z"/></svg>`;
+
+    container.innerHTML = CFG.events
       .map((ev) => {
         const title = isMr ? ev.titleMr : ev.titleEn;
         const subtitle = isMr ? ev.subtitleMr : ev.subtitleEn;
@@ -303,65 +303,119 @@
         const day = isMr ? ev.dayMr : ev.dayEn;
         const time = isMr ? ev.timeMr : ev.timeEn;
         const venue = isMr ? ev.venueMr : ev.venueEn;
-
-        const mapButton = ev.mapUrl
-          ? `<a href="${ev.mapUrl}" target="_blank" rel="noopener noreferrer" class="btn-soft">${dict.directions}</a>`
+        const venueShort = venue.split(",")[0];
+        const mapBtn = ev.mapUrl
+          ? `<a href="${ev.mapUrl}" target="_blank" rel="noopener noreferrer" class="text-link-btn">${dict.openMap}</a>`
           : "";
 
+        const isOpen = openCurtains.has(ev.id);
         return `
-          <article class="event-card" data-event="${ev.id}">
-            <div class="event-media">
-              <img src="${ev.image}" alt="${title}" loading="lazy" />
-              <span class="event-date-pill">${day} • ${date}</span>
-            </div>
-            <div class="event-body">
-              <h3 class="event-title">${title}</h3>
-              <p class="event-subtitle">${subtitle}</p>
-              <ul class="event-details">
-                <li>
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
-                    <rect x="3" y="4" width="18" height="18" rx="3" />
-                    <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
-                  </svg>
-                  <span><strong>${dict.lblDate}</strong>${day}, ${date}</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
-                    <circle cx="12" cy="12" r="9" />
-                    <path d="M12 7v5l3 2" stroke-linecap="round" />
-                  </svg>
-                  <span><strong>${dict.lblTime}</strong>${time}</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                  <span><strong>${dict.lblVenue}</strong>${venue}</span>
-                </li>
-              </ul>
-              <div class="event-footer">
-                <button type="button" class="btn-chip" data-ics="${ev.id}">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7">
-                    <rect x="3" y="4" width="18" height="18" rx="3" />
-                    <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
-                  </svg>
-                  ${dict.addToCal}
-                </button>
-                ${mapButton}
+          <article class="jharokha-card${isOpen ? " is-open" : ""}" data-event="${ev.id}">
+            <img src="assets/jharokha-dome.jpg" alt="" class="jharokha-dome-img" aria-hidden="true" loading="lazy" />
+            <div class="jharokha-frame">
+              <div class="jharokha-reveal-body">
+                <div class="jharokha-icon">${iconFor(ev.id)}</div>
+                <h3 class="jharokha-title">${title}</h3>
+                <p class="jharokha-datetime">${day}, ${date}<br/><span style="font-weight:400;opacity:0.8">${time}</span></p>
+                <p class="jharokha-venue">${venueShort}</p>
+                <p class="jharokha-desc">${subtitle}</p>
+                <div class="jharokha-actions">
+                  ${mapBtn}
+                </div>
               </div>
+              <button type="button" class="jharokha-curtain" aria-expanded="${isOpen}" aria-label="Reveal ${title} details">
+                <span class="curtain-label">${title}</span>
+                <span class="curtain-clasp">${lotusSvg}</span>
+                <span class="curtain-tap">${dict.tapToReveal}</span>
+              </button>
             </div>
-          </article>
-        `;
+            <div class="jharokha-footer-bar" style="width:82%;margin-inline:auto;border-radius:0 0 8px 8px;border-inline:5px solid #d4a653;border-bottom:5px solid #c9973e;">
+              <button type="button" class="text-link-btn" data-ics="${ev.id}">${dict.addToCal}</button>
+            </div>
+            <div class="jharokha-water-lines" aria-hidden="true"></div>
+          </article>`;
       })
       .join("");
   }
 
-  /* ---------------- ICS Calendar Generator ---------------- */
+  document.addEventListener("click", (e) => {
+    const curtain = e.target.closest(".jharokha-curtain");
+    if (curtain) {
+      const card = curtain.closest(".jharokha-card");
+      if (!card) return;
+      const open = card.classList.toggle("is-open");
+      curtain.setAttribute("aria-expanded", String(open));
+      if (open) openCurtains.add(card.dataset.event);
+      else openCurtains.delete(card.dataset.event);
+      return;
+    }
+    const icsBtn = e.target.closest("[data-ics]");
+    if (icsBtn) {
+      downloadIcs(icsBtn.dataset.ics);
+      return;
+    }
+    const trigger = e.target.closest("[data-lightbox]");
+    if (trigger && lightbox && lightboxImg) {
+      lightboxImg.src = trigger.dataset.lightbox;
+      if (lightboxCap) lightboxCap.textContent = trigger.dataset.caption || "";
+      lightbox.showModal();
+    }
+  });
+
+  /* ---------------- Opening Doors & "Turn the flower" Clasp ---------------- */
+  const overlay = document.getElementById("intro-overlay");
+  const openBtn = document.getElementById("open-invite-btn");
+  const skipBtn = document.getElementById("skip-opening-btn");
+
+  function openInvitation(instant = false) {
+    if (!overlay || overlay.classList.contains("is-opening")) return;
+    startPetals();
+    startMusic();
+    document.body.classList.remove("locked");
+
+    if (instant) {
+      overlay.classList.add("is-opening", "is-gone");
+      return;
+    }
+
+    openBtn?.classList.add("is-turning");
+    setTimeout(() => {
+      overlay.classList.add("is-opening");
+    }, 480);
+    setTimeout(() => {
+      overlay.classList.add("is-gone");
+    }, 1720);
+  }
+
+  openBtn?.addEventListener("click", () => openInvitation(false));
+  skipBtn?.addEventListener("click", () => openInvitation(true));
+
+  /* ---------------- Navigation Menu Drawer ---------------- */
+  const menuBtn = document.getElementById("menu-toggle");
+  const navDrawer = document.getElementById("nav-drawer");
+
+  menuBtn?.addEventListener("click", () => {
+    const isHidden = navDrawer?.hasAttribute("hidden");
+    if (isHidden) {
+      navDrawer.removeAttribute("hidden");
+      menuBtn.setAttribute("aria-expanded", "true");
+    } else {
+      navDrawer?.setAttribute("hidden", "");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  navDrawer?.addEventListener("click", (e) => {
+    if (e.target.closest("a")) {
+      navDrawer.setAttribute("hidden", "");
+      menuBtn?.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* ---------------- ICS Calendar Download ---------------- */
   function downloadIcs(eventId) {
     const ev = CFG.events.find((e) => e.id === eventId);
     if (!ev) return;
-
     const lines = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
@@ -388,37 +442,24 @@
     showToast(I18N[currentLang].icsToast);
   }
 
-  document.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-ics]");
-    if (btn) downloadIcs(btn.dataset.ics);
-  });
-
-  /* ---------------- Countdown ---------------- */
+  /* ---------------- Live Countdown ---------------- */
   function updateCountdown() {
     const target = new Date(CFG.weddingDateISO).getTime();
-    const now = Date.now();
-    const diff = Math.max(0, target - now);
-
-    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-    const minutes = Math.floor((diff / (1000 * 60)) % 60);
-    const seconds = Math.floor((diff / 1000) % 60);
-
+    const diff = Math.max(0, target - Date.now());
     const set = (id, val) => {
       const el = document.getElementById(id);
       if (el) el.textContent = String(val).padStart(2, "0");
     };
-    set("cd-days", days);
-    set("cd-hours", hours);
-    set("cd-minutes", minutes);
-    set("cd-seconds", seconds);
+    set("cd-days", Math.floor(diff / 86400000));
+    set("cd-hours", Math.floor((diff / 3600000) % 24));
+    set("cd-minutes", Math.floor((diff / 60000) % 60));
+    set("cd-seconds", Math.floor((diff / 1000) % 60));
   }
 
-  /* ---------------- Ambient Floating Blossom Petals ---------------- */
+  /* ---------------- Floating Rose Petals ---------------- */
   function startPetals() {
     if (petalsActive || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     petalsActive = true;
-
     const canvas = document.getElementById("petal-canvas");
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
@@ -427,19 +468,19 @@
     let height = (canvas.height = window.innerHeight);
 
     const colors = [
-      "rgba(244, 198, 206, 0.72)",
-      "rgba(251, 224, 228, 0.76)",
-      "rgba(232, 168, 178, 0.58)",
-      "rgba(255, 240, 234, 0.72)",
+      "rgba(222, 118, 148, 0.62)",
+      "rgba(244, 178, 196, 0.72)",
+      "rgba(182, 86, 118, 0.45)",
+      "rgba(255, 224, 232, 0.7)",
     ];
 
-    const count = Math.min(28, Math.max(14, Math.floor(width / 55)));
+    const count = Math.min(24, Math.max(12, Math.floor(width / 60)));
     const petals = Array.from({ length: count }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      r: 4 + Math.random() * 6,
-      vx: -0.35 + Math.random() * 0.7,
-      vy: 0.45 + Math.random() * 0.75,
+      r: 4 + Math.random() * 5,
+      vx: -0.3 + Math.random() * 0.6,
+      vy: 0.45 + Math.random() * 0.7,
       rot: Math.random() * Math.PI * 2,
       vrot: (Math.random() - 0.5) * 0.025,
       sway: Math.random() * Math.PI * 2,
@@ -454,24 +495,20 @@
     function frame() {
       ctx.clearRect(0, 0, width, height);
       for (const p of petals) {
-        p.sway += 0.015;
+        p.sway += 0.016;
         p.x += p.vx + Math.sin(p.sway) * 0.35;
         p.y += p.vy;
         p.rot += p.vrot;
-
         if (p.y > height + 20) {
           p.y = -20;
           p.x = Math.random() * width;
         }
-        if (p.x > width + 20) p.x = -20;
-        if (p.x < -20) p.x = width + 20;
-
         ctx.save();
         ctx.translate(p.x, p.y);
         ctx.rotate(p.rot);
         ctx.fillStyle = p.color;
         ctx.beginPath();
-        ctx.ellipse(0, 0, p.r, p.r * 0.58, 0, 0, Math.PI * 2);
+        ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
         ctx.fill();
         ctx.restore();
       }
@@ -480,37 +517,12 @@
     requestAnimationFrame(frame);
   }
 
-  /* ---------------- Subtle Gentle Ambient Music (Optional mp3 or soft harp chime) ---------------- */
+  /* ---------------- Soft Background Music (Fade-in to 16%) ---------------- */
   const musicBtn = document.getElementById("music-toggle");
-
-  function playSoftChimeChord() {
-    if (!audioCtx || !musicPlaying) return;
-    const notes = [261.63, 329.63, 392.0, 493.88, 523.25];
-    const now = audioCtx.currentTime;
-    notes.forEach((freq, i) => {
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.type = "sine";
-      osc.frequency.setValueAtTime(freq, now + i * 0.35);
-      gain.gain.setValueAtTime(0.0001, now + i * 0.35);
-      gain.gain.exponentialRampToValueAtTime(0.018, now + i * 0.35 + 0.18);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.35 + 3.2);
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start(now + i * 0.35);
-      osc.stop(now + i * 0.35 + 3.4);
-    });
-  }
-
-  const TARGET_MUSIC_VOLUME = 0.16;
-  let fadeTimer = null;
 
   function fadeMusicTo(target) {
     if (!audioEl) return;
-    if (fadeTimer) {
-      clearInterval(fadeTimer);
-      fadeTimer = null;
-    }
+    if (fadeTimer) clearInterval(fadeTimer);
     const step = 0.015;
     fadeTimer = setInterval(() => {
       if (!audioEl) return;
@@ -523,6 +535,25 @@
         audioEl.volume = Math.max(0, Math.min(1, audioEl.volume + Math.sign(diff) * step));
       }
     }, 120);
+  }
+
+  function playSoftChimeChord() {
+    if (!audioCtx || !musicPlaying) return;
+    const notes = [261.63, 329.63, 392.0, 493.88];
+    const now = audioCtx.currentTime;
+    notes.forEach((freq, i) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, now + i * 0.35);
+      gain.gain.setValueAtTime(0.0001, now + i * 0.35);
+      gain.gain.exponentialRampToValueAtTime(0.014, now + i * 0.35 + 0.18);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.35 + 3.0);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now + i * 0.35);
+      osc.stop(now + i * 0.35 + 3.2);
+    });
   }
 
   function startMusic() {
@@ -542,7 +573,6 @@
       .play()
       .then(() => fadeMusicTo(TARGET_MUSIC_VOLUME))
       .catch(() => {
-        // Fallback to gentle synthesized ambient chimes if audio fails to load
         const AudioContextClass = window.AudioContext || window.webkitAudioContext;
         if (!AudioContextClass) return;
         if (!audioCtx) audioCtx = new AudioContextClass();
@@ -572,23 +602,11 @@
     else startMusic();
   });
 
-  /* ---------------- Opening Curtain ---------------- */
-  const overlay = document.getElementById("intro-overlay");
-  const openBtn = document.getElementById("open-invite-btn");
-  openBtn?.addEventListener("click", () => {
-    overlay?.classList.add("is-opening");
-    document.body.classList.remove("locked");
-    startPetals();
-    startMusic();
-    setTimeout(() => overlay?.classList.add("is-gone"), 1150);
-  });
-
-  /* ---------------- Language Buttons ---------------- */
+  /* ---------------- Language Buttons & Share ---------------- */
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
   });
 
-  /* ---------------- Share & Copy ---------------- */
   document.getElementById("copy-link-btn")?.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(window.location.href);
@@ -616,7 +634,7 @@
         if (Array.isArray(parsed) && parsed.length > 0) return parsed;
       }
     } catch {
-      // Ignore storage errors
+      // ignore
     }
     return defaultWishes;
   }
@@ -625,7 +643,7 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(wishes.slice(0, 30)));
     } catch {
-      // Ignore storage errors
+      // ignore
     }
   }
 
@@ -638,8 +656,7 @@
   function renderWishes() {
     const list = document.getElementById("wishes-list");
     if (!list) return;
-    const wishes = loadWishes();
-    list.innerHTML = wishes
+    list.innerHTML = loadWishes()
       .map(
         (w) => `
         <article class="wish-item">
@@ -662,7 +679,8 @@
     e.preventDefault();
     const nameInput = document.getElementById("guest-name");
     const guests = document.getElementById("guest-count")?.value || "2";
-    const attending = document.getElementById("guest-attending")?.value || "Both Haldi & Wedding";
+    const selected = [...rsvpForm.querySelectorAll('input[name="eventChoice"]:checked')].map((i) => i.value);
+    const attending = selected.length ? selected.join(" & ") : "Sending Blessings";
     const wishText = document.getElementById("guest-wish")?.value.trim();
 
     const name = nameInput?.value.trim();
@@ -687,7 +705,7 @@
       dialogSummary.textContent =
         currentLang === "mr"
           ? `${name}, आपला प्रतिसाद (${attending}) नोंदवला गेला आहे. १५ व १६ फेब्रुवारी २०२७ रोजी आपली वाट पाहत आहोत!`
-          : `Thank you, ${name}! Your RSVP (${guests} guest${guests === "1" ? "" : "s"} — ${attending}) has been recorded.`;
+          : `Thank you, ${name}! Your reply (${guests} guest${guests === "1" ? "" : "s"} — ${attending}) has been recorded.`;
     }
 
     if (dialogWaBtn) {
@@ -710,28 +728,19 @@
     rsvpDialog?.close();
   });
 
-  /* ---------------- Photo Lightbox ---------------- */
+  /* ---------------- Lightbox ---------------- */
   const lightbox = document.getElementById("lightbox-dialog");
   const lightboxImg = document.getElementById("lightbox-img");
   const lightboxCap = document.getElementById("lightbox-caption");
 
-  document.addEventListener("click", (e) => {
-    const trigger = e.target.closest("[data-lightbox]");
-    if (!trigger || !lightbox || !lightboxImg) return;
-    lightboxImg.src = trigger.dataset.lightbox;
-    if (lightboxCap) lightboxCap.textContent = trigger.dataset.caption || "";
-    lightbox.showModal();
-  });
-
   document.getElementById("lightbox-close")?.addEventListener("click", () => {
     lightbox?.close();
   });
-
   lightbox?.addEventListener("click", (e) => {
     if (e.target === lightbox) lightbox.close();
   });
 
-  /* ---------------- Scroll Reveal & Subtle Parallax ---------------- */
+  /* ---------------- Scroll Reveal ---------------- */
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -741,35 +750,9 @@
         }
       });
     },
-    { threshold: 0.14 }
+    { threshold: 0.02, rootMargin: "0px 0px -30px 0px" }
   );
   document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-  const parallaxNodes = [...document.querySelectorAll("[data-parallax]")];
-  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && parallaxNodes.length) {
-    let ticking = false;
-    window.addEventListener(
-      "scroll",
-      () => {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(() => {
-          const vh = window.innerHeight;
-          parallaxNodes.forEach((node) => {
-            const parent = node.parentElement;
-            if (!parent) return;
-            const rect = parent.getBoundingClientRect();
-            if (rect.bottom < -100 || rect.top > vh + 100) return;
-            const speed = parseFloat(node.dataset.parallax) || 0.15;
-            const offset = (rect.top - vh * 0.5) * speed;
-            node.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
-          });
-          ticking = false;
-        });
-      },
-      { passive: true }
-    );
-  }
 
   /* ---------------- Boot ---------------- */
   const hashEl = document.getElementById("wedding-hashtag");
