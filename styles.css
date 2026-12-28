@@ -578,15 +578,14 @@ a {
   height: 100%;
   object-fit: cover;
   object-position: 54% 24%;
-  transform: scale(1.1);
+  transform: scale(1.08);
   transform-origin: center center;
-  filter: blur(3.5px) saturate(1.04);
 }
 
 .hero-top-wash {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(251, 247, 238, 0.74) 0%, rgba(251, 247, 238, 0.36) 32%, rgba(251, 247, 238, 0.12) 60%, transparent 80%);
+  background: linear-gradient(180deg, rgba(251, 247, 238, 0.72) 0%, rgba(251, 247, 238, 0.34) 28%, rgba(251, 247, 238, 0.04) 52%, transparent 72%);
   pointer-events: none;
 }
 
