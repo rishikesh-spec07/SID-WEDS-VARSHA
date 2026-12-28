@@ -119,6 +119,7 @@ window.WEDDING_CONFIG = {
   },
   rsvp: {
     whatsappNumber: "", // Optional: e.g. "9198XXXXXXXX" (without +)
+    googleSheetWebhookUrl: "", // Paste your Google Apps Script Web App URL here
     contactNameEn: "Tandale & Chate Family",
     contactNameMr: "तांदळे व चाटे परिवार",
   },

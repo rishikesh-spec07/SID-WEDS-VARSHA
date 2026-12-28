@@ -742,10 +742,11 @@
     return div.innerHTML;
   }
 
-  function renderWishes() {
+  function renderWishes(remoteWishes) {
     const list = document.getElementById("wishes-list");
     if (!list) return;
-    list.innerHTML = loadWishes()
+    const wishes = Array.isArray(remoteWishes) && remoteWishes.length ? remoteWishes : loadWishes();
+    list.innerHTML = wishes
       .map(
         (w) => `
         <article class="wish-item">
@@ -757,6 +758,36 @@
         </article>`
       )
       .join("");
+  }
+
+  async function fetchSheetWishes() {
+    const url = CFG.rsvp?.googleSheetWebhookUrl;
+    if (!url) return;
+    try {
+      const res = await fetch(url);
+      if (!res.ok) return;
+      const rows = await res.json();
+      if (Array.isArray(rows) && rows.length) {
+        renderWishes([...rows, ...defaultWishes]);
+      }
+    } catch {
+      // Fall back silently to local wishes
+    }
+  }
+
+  async function submitToGoogleSheet(payload) {
+    const url = CFG.rsvp?.googleSheetWebhookUrl;
+    if (!url) return;
+    try {
+      await fetch(url, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload),
+      });
+    } catch {
+      // Local copy is already saved in localStorage
+    }
   }
 
   const rsvpForm = document.getElementById("rsvp-form");
@@ -789,6 +820,9 @@
     wishes.unshift({ name, attending: `${guests} • ${attending}`, wish: finalWish });
     saveWishes(wishes);
     renderWishes();
+
+    // Send live copy to Google Sheets if configured
+    submitToGoogleSheet({ name, guests, attending, wish: finalWish });
 
     if (dialogSummary) {
       dialogSummary.textContent =
@@ -865,6 +899,7 @@
 
   applyLanguage("en");
   renderWishes();
+  fetchSheetWishes();
   updateCountdown();
   setInterval(updateCountdown, 1000);
 })();
