@@ -202,24 +202,24 @@
             <div class="scroll-couple-grid">
               <div class="scroll-person">
                 <div class="mini-portrait">
-                  <img src="assets/bride.jpg" alt="Varsha Chate" class="portrait-bride" loading="lazy" />
-                </div>
-                <h3 class="person-first" data-name="brideFirst">Varsha</h3>
-                <p class="person-last" data-name="brideLast">CHATE</p>
-                <p class="person-rel" data-i18n="daughterOf">Daughter of</p>
-                <p class="person-parent" data-i18n="brideFatherName">Mr. Kisan Chate</p>
-              </div>
-
-              <span class="scroll-amp" aria-hidden="true">&amp;</span>
-
-              <div class="scroll-person">
-                <div class="mini-portrait">
                   <img src="assets/groom.jpg" alt="Siddharth Tandale" class="portrait-groom" loading="lazy" />
                 </div>
                 <h3 class="person-first" data-name="groomFirst">Siddharth</h3>
                 <p class="person-last" data-name="groomLast">TANDALE</p>
                 <p class="person-rel" data-i18n="sonOf">Son of</p>
                 <p class="person-parent" data-i18n="groomFatherName">Mr. Sunil Tandale</p>
+              </div>
+
+              <span class="scroll-amp" aria-hidden="true">&amp;</span>
+
+              <div class="scroll-person">
+                <div class="mini-portrait">
+                  <img src="assets/bride.jpg" alt="Varsha Chate" class="portrait-bride" loading="lazy" />
+                </div>
+                <h3 class="person-first" data-name="brideFirst">Varsha</h3>
+                <p class="person-last" data-name="brideLast">CHATE</p>
+                <p class="person-rel" data-i18n="daughterOf">Daughter of</p>
+                <p class="person-parent" data-i18n="brideFatherName">Mr. Kisan Chate</p>
               </div>
             </div>
           </div>
@@ -241,47 +241,46 @@
           <span class="heading-script" data-i18n="theDateWord">the date</span>
         </h2>
 
-        <div class="arch-calendar-card">
-          <div class="cal-arch-photo">
-            <img src="assets/lake-floral-arch.jpg" alt="Tranquil lake palace view" loading="lazy" />
-            <div class="cal-arch-fade" aria-hidden="true"></div>
-          </div>
-
-          <div class="cal-wax-seal" aria-hidden="true">
-            <span>S&amp;V</span>
-          </div>
-
-          <div class="cal-body">
-            <h3 class="cal-month">
-              <span class="cal-month-script" data-i18n="febFull">February</span>
-              <span class="cal-year" data-i18n="weddingYearNum">2027</span>
-            </h3>
-
-            <div class="cal-weekdays" id="cal-weekdays">
-              <!-- Filled by script.js -->
+        <div class="save-date-layout">
+          <div class="arch-calendar-card">
+            <div class="cal-arch-photo">
+              <img src="assets/lake-floral-arch.jpg" alt="Tranquil lake palace view" loading="lazy" />
+              <div class="cal-arch-fade" aria-hidden="true"></div>
             </div>
-            <div class="cal-days" id="cal-days">
-              <!-- Filled by script.js (Feb 2027 starts Monday; 15 ringed, 16 pink heart!) -->
+
+            <div class="cal-wax-seal" aria-hidden="true">
+              <span>S&amp;V</span>
             </div>
-            <p class="cal-legend">
-              <span><i class="dot-haldi"></i> <span data-i18n="legendHaldi">15 • Haldi</span></span>
-              <span><i class="dot-wedding">♥</i> <span data-i18n="legendWedding">16 • Shubh Vivah</span></span>
-            </p>
+
+            <div class="cal-body">
+              <h3 class="cal-month">
+                <span class="cal-month-script" data-i18n="febFull">February</span>
+                <span class="cal-year" data-i18n="weddingYearNum">2027</span>
+              </h3>
+
+              <div class="cal-weekdays" id="cal-weekdays"></div>
+              <div class="cal-days" id="cal-days"></div>
+              <p class="cal-legend">
+                <span><i class="dot-haldi"></i> <span data-i18n="legendHaldi">15 • Haldi</span></span>
+                <span><i class="dot-wedding">♥</i> <span data-i18n="legendWedding">16 • Shubh Vivah</span></span>
+              </p>
+            </div>
           </div>
-        </div>
 
-        <div class="cal-links">
-          <button type="button" class="text-link-btn" data-ics="wedding" data-i18n="addToCalWedding">Add to calendar</button>
-          <span class="link-sep" aria-hidden="true">•</span>
-          <button type="button" class="text-link-btn" data-ics="haldi" data-i18n="addToCalHaldi">Save Haldi (15 Feb)</button>
-        </div>
+          <div class="save-date-aside">
+            <div class="mini-countdown" aria-live="polite">
+              <div class="mc-unit"><strong id="cd-days">00</strong><span data-i18n="days">Days</span></div>
+              <div class="mc-unit"><strong id="cd-hours">00</strong><span data-i18n="hours">Hours</span></div>
+              <div class="mc-unit"><strong id="cd-minutes">00</strong><span data-i18n="minutes">Minutes</span></div>
+              <div class="mc-unit"><strong id="cd-seconds">00</strong><span data-i18n="seconds">Seconds</span></div>
+            </div>
 
-        <!-- Compact Live Countdown -->
-        <div class="mini-countdown" aria-live="polite">
-          <div class="mc-unit"><strong id="cd-days">00</strong><span data-i18n="days">Days</span></div>
-          <div class="mc-unit"><strong id="cd-hours">00</strong><span data-i18n="hours">Hours</span></div>
-          <div class="mc-unit"><strong id="cd-minutes">00</strong><span data-i18n="minutes">Minutes</span></div>
-          <div class="mc-unit"><strong id="cd-seconds">00</strong><span data-i18n="seconds">Seconds</span></div>
+            <div class="cal-links">
+              <button type="button" class="text-link-btn" data-ics="wedding" data-i18n="addToCalWedding">Add to calendar</button>
+              <span class="link-sep" aria-hidden="true">•</span>
+              <button type="button" class="text-link-btn" data-ics="haldi" data-i18n="addToCalHaldi">Save Haldi (15 Feb)</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -310,24 +309,6 @@
         </h2>
 
         <div class="medallion-stack">
-          <figure class="medallion-item">
-            <button type="button" class="medallion-btn" data-lightbox="assets/bride.jpg" data-caption="Varsha Chate — The Bride" aria-label="View Varsha's portrait">
-              <span class="medallion-ring">
-                <img src="assets/bride.jpg" alt="Varsha Chate smiling in blush pink saree" class="portrait-bride" loading="lazy" />
-              </span>
-            </button>
-            <figcaption data-i18n="capBride">Varsha • Daughter of Mr. Kisan Chate</figcaption>
-          </figure>
-
-          <figure class="medallion-item">
-            <button type="button" class="medallion-btn" data-lightbox="assets/groom.jpg" data-caption="Siddharth Tandale — The Groom" aria-label="View Siddharth's portrait">
-              <span class="medallion-ring">
-                <img src="assets/groom.jpg" alt="Siddharth Tandale by the ocean" class="portrait-groom" loading="lazy" />
-              </span>
-            </button>
-            <figcaption data-i18n="capGroom">Siddharth • Son of Mr. Sunil Tandale</figcaption>
-          </figure>
-
           <figure class="medallion-item">
             <button type="button" class="medallion-btn" data-lightbox="assets/couple-bouquet.jpg" data-caption="Engagement Celebration • 26 July 2026" aria-label="View couple photo with roses">
               <span class="medallion-ring">

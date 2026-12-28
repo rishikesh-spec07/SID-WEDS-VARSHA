@@ -105,14 +105,13 @@ a {
   display: none !important;
 }
 
-/* Centered Luxury E-Card Shell (Full-bleed on phones, framed on desktop) */
+/* Full-Screen Responsive Shell across Mobile, Tablet & Laptop/PC */
 .invite-shell {
-  width: min(100%, var(--shell-width));
-  margin-inline: auto;
+  width: 100%;
+  min-height: 100svh;
   background: var(--paper);
-  box-shadow: 0 28px 90px -28px rgba(32, 24, 18, 0.34);
   position: relative;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 /* Floating Rose Petals Canvas */
@@ -128,13 +127,13 @@ a {
 /* Top-Right Language Switch */
 .lang-float {
   position: fixed;
-  top: 0.9rem;
-  right: max(0.9rem, calc((100vw - var(--shell-width)) / 2 + 0.9rem));
+  top: 1rem;
+  right: 1.15rem;
   z-index: 120;
   display: inline-flex;
   padding: 0.22rem;
   border-radius: 999px;
-  background: rgba(251, 247, 238, 0.88);
+  background: rgba(251, 247, 238, 0.9);
   backdrop-filter: blur(10px);
   border: 1px solid rgba(200, 154, 73, 0.35);
   box-shadow: 0 8px 22px -10px rgba(38, 24, 20, 0.3);
@@ -183,11 +182,11 @@ a {
 }
 
 .fab-left {
-  left: max(1rem, calc((100vw - var(--shell-width)) / 2 + 1rem));
+  left: 1.25rem;
 }
 
 .fab-right {
-  right: max(1rem, calc((100vw - var(--shell-width)) / 2 + 1rem));
+  right: 1.25rem;
 }
 
 .fab .icon-music-on {
@@ -205,8 +204,8 @@ a {
 
 .nav-drawer {
   position: fixed;
-  bottom: 4.4rem;
-  right: max(1rem, calc((100vw - var(--shell-width)) / 2 + 1rem));
+  bottom: 4.5rem;
+  right: 1.25rem;
   z-index: 80;
   min-width: 190px;
   padding: 0.65rem;
@@ -258,10 +257,9 @@ a {
 
 .door-stage {
   position: relative;
-  width: min(100vw, var(--shell-width));
+  width: 100vw;
   height: 100svh;
   overflow: hidden;
-  box-shadow: 0 28px 90px -24px rgba(28, 18, 14, 0.45);
   background: var(--sage-glow);
 }
 
@@ -652,7 +650,13 @@ a {
 .section-inner {
   position: relative;
   z-index: 2;
-  max-width: 440px;
+  width: min(100%, 1040px);
+  margin-inline: auto;
+}
+
+.gold-scroll {
+  position: relative;
+  width: min(100%, 780px);
   margin-inline: auto;
 }
 
@@ -796,13 +800,13 @@ a {
 }
 
 .mini-portrait {
-  width: 72px;
-  height: 72px;
+  width: 104px;
+  height: 104px;
   border-radius: 50%;
-  padding: 3px;
-  margin-bottom: 0.6rem;
+  padding: 4px;
+  margin-bottom: 0.75rem;
   background: linear-gradient(135deg, #eccd8f, #b98232);
-  box-shadow: 0 8px 18px -10px rgba(72, 44, 18, 0.45);
+  box-shadow: 0 10px 22px -10px rgba(72, 44, 18, 0.45);
 }
 
 .mini-portrait img {
@@ -861,9 +865,42 @@ a {
 .scroll-amp {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 1.45rem;
+  font-size: 1.75rem;
   color: var(--gold-dark);
-  padding-top: 2.3rem;
+  padding-top: 3.1rem;
+}
+
+.save-date-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+  justify-items: center;
+}
+
+.save-date-aside {
+  width: min(100%, 420px);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.airmail-envelope {
+  position: relative;
+  width: min(100%, 600px);
+  margin-inline: auto;
+  border-radius: 10px;
+  background: #fdf9f2;
+  border: 1px solid rgba(200, 154, 73, 0.32);
+  box-shadow: 0 22px 48px -22px rgba(32, 46, 44, 0.36);
+  overflow: hidden;
+  text-align: left;
+}
+
+.wishes-block {
+  margin-top: 2.8rem;
+  width: min(100%, 680px);
+  margin-inline: auto;
+  text-align: left;
 }
 
 /* =========================================================================
@@ -1852,6 +1889,169 @@ a {
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* =========================================================================
+   RESPONSIVE BREAKPOINTS: Tablet (720px+) & Laptop / Desktop (980px+)
+   ========================================================================= */
+@media (min-width: 720px) {
+  .parchment-section,
+  .aqua-fade-section,
+  .teal-section,
+  .moments-fade-section {
+    padding: 5.5rem 2.5rem;
+  }
+
+  .scroll-paper {
+    padding: 3rem 2.8rem 2.8rem;
+  }
+
+  .scroll-message {
+    font-size: 1.32rem;
+    max-width: 580px;
+    margin-inline: auto;
+  }
+
+  .mini-portrait {
+    width: 136px;
+    height: 136px;
+    padding: 5px;
+    margin-bottom: 0.9rem;
+  }
+
+  .person-first {
+    font-size: 1.95rem;
+  }
+
+  .person-parent {
+    font-size: 1.12rem;
+  }
+
+  .scroll-amp {
+    font-size: 2.1rem;
+    padding-top: 3.9rem;
+  }
+
+  .jharokha-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem 2rem;
+    align-items: stretch;
+  }
+
+  .jharokha-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .jharokha-frame {
+    flex: 1;
+    min-height: 300px;
+  }
+
+  .medallion-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem 3rem;
+    max-width: 760px;
+    margin-inline: auto;
+  }
+
+  .medallion-ring {
+    width: 280px;
+    height: 280px;
+    padding: 8px;
+  }
+
+  .venue-photo-frame {
+    width: min(100%, 560px);
+  }
+
+  .venue-address {
+    max-width: 520px;
+    font-size: 1.04rem;
+  }
+
+  .venue-cta-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .airmail-envelope {
+    width: min(100%, 620px);
+    margin-inline: auto;
+  }
+
+  .wishes-block {
+    width: min(100%, 680px);
+    margin-inline: auto;
+  }
+
+  .wishes-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .hero-stage {
+    min-height: 100svh;
+  }
+
+  .hero-scene-img {
+    object-position: center 65%;
+  }
+
+  .save-date-layout {
+    grid-template-columns: auto minmax(0, 440px);
+    justify-content: center;
+    gap: 4rem;
+  }
+
+  .arch-calendar-card {
+    width: 370px;
+    margin: 0;
+  }
+
+  .save-date-aside {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  .mini-countdown {
+    max-width: 440px;
+    gap: 0.9rem;
+  }
+
+  .mc-unit {
+    padding: 1.15rem 0.6rem;
+  }
+
+  .mc-unit strong {
+    font-size: 2.15rem;
+  }
+
+  .mc-unit span {
+    font-size: 0.7rem;
+  }
+
+  .medallion-stack {
+    max-width: 860px;
+  }
+
+  .medallion-ring {
+    width: 320px;
+    height: 320px;
+  }
+
+  .closing-floral-bg {
+    height: 310px;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+
+  .closing-footer {
+    padding: 4.5rem 2rem 14rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
