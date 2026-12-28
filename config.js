@@ -45,7 +45,7 @@ window.WEDDING_CONFIG = {
     titleMr: "चि. सौ. कां.",
     fatherNameEn: "Mr. Kisan Chate",
     fatherNameMr: "श्री. किसन चाटे",
-    photo: "assets/bride.jpg",
+    photo: "assets/bride.jpg?v=4",
     taglineEn: "Shy for five minutes. A full podcast after that.",
     taglineMr: "पहिली पाच मिनिटं शांत, नंतर न थांबणारा गप्पांचा पाऊस!",
     notesEn: [

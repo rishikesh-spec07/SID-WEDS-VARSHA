@@ -863,9 +863,9 @@ body.hero-live .hero-overlay-text .bounce-4 {
   border: 2px solid #fffdf8;
 }
 
-/* Careful portrait framing for bride & NEW groom photo */
+/* Careful portrait framing for NEW bride & groom photos */
 .portrait-bride {
-  object-position: 50% 18%;
+  object-position: 48% 16%;
 }
 
 .portrait-groom {
