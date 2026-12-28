@@ -122,5 +122,5 @@ window.WEDDING_CONFIG = {
     contactNameEn: "Tandale & Chate Family",
     contactNameMr: "तांदळे व चाटे परिवार",
   },
-  optionalMusicPath: "assets/music.mp3",
+  optionalMusicPath: "assets/music.mp3?v=11",
 };
