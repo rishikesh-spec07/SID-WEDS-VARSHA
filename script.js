@@ -28,6 +28,8 @@
       sonOf: "Son of",
       brideFatherName: "Mr. Kisan Chate",
       groomFatherName: "Mr. Sunil Tandale",
+      groomCardLabel: "THE GROOM",
+      brideCardLabel: "THE BRIDE",
       savePrefix: "Save",
       theDateWord: "the date",
       febFull: "February",
@@ -102,6 +104,8 @@
       sonOf: "सुपुत्र",
       brideFatherName: "श्री. किसन चाटे",
       groomFatherName: "श्री. सुनील तांदळे",
+      groomCardLabel: "वर परिचय",
+      brideCardLabel: "वधू परिचय",
       savePrefix: "शुभ",
       theDateWord: "तारखा",
       febFull: "फेब्रुवारी",
@@ -234,7 +238,90 @@
     if (wishInput) wishInput.placeholder = dict.phWish;
 
     renderCalendar();
+    renderCoupleNotes();
     renderJharokhas();
+  }
+
+  /* ---------------- Meet the Couple: Orbiting Comment Cards ---------------- */
+  function renderCoupleNotes() {
+    const grid = document.getElementById("couple-notes-grid");
+    if (!grid) return;
+    const isMr = currentLang === "mr";
+    const dict = I18N[currentLang];
+
+    const buildCard = (person, roleLabel, tiltClass, photoClass) => {
+      const notes = (isMr ? person.notesMr : person.notesEn) || [];
+      if (notes.length < 6) return "";
+      const fullName = isMr ? person.fullNameMr : person.fullName;
+      const tagline = isMr ? person.taglineMr : person.taglineEn;
+      return `
+        <article class="note-profile-card ${tiltClass}">
+          <p class="note-role">${roleLabel}</p>
+          <h3 class="note-name">${fullName}</h3>
+          <p class="note-tagline">${tagline}</p>
+
+          <div class="note-top-pills">
+            <span class="note-chip">${notes[0]}</span>
+            <span class="note-chip">${notes[1]}</span>
+          </div>
+
+          <div class="note-orbit-stage">
+            <span class="note-chip orbit-note orbit-tl">${notes[2]}</span>
+            <span class="note-chip orbit-note orbit-tr">${notes[3]}</span>
+            <div class="orbit-ring">
+              <div class="orbit-photo-wrap">
+                <img src="${person.photo}" alt="${fullName}" class="${photoClass}" loading="lazy" />
+              </div>
+            </div>
+            <span class="note-chip orbit-note orbit-bl">${notes[4]}</span>
+            <span class="note-chip orbit-note orbit-br">${notes[5]}</span>
+          </div>
+        </article>`;
+    };
+
+    // Groom FIRST, Bride SECOND
+    grid.innerHTML =
+      buildCard(CFG.groom, dict.groomCardLabel, "tilt-left", "portrait-groom") +
+      buildCard(CFG.bride, dict.brideCardLabel, "tilt-right", "portrait-bride");
+  }
+
+  /* ---------------- Live Calendar Sweep (1 → 15 → 16) ---------------- */
+  let calSweepRunning = false;
+  let calSweepDone = false;
+
+  function playCalendarSweep() {
+    if (calSweepRunning || calSweepDone || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const dayEls = [...document.querySelectorAll("#cal-days .cal-day")];
+    if (!dayEls.length) return;
+    calSweepRunning = true;
+
+    let idx = 0;
+    const tick = () => {
+      dayEls.forEach((el) => el.classList.remove("is-sweeping"));
+      if (idx >= dayEls.length) {
+        calSweepRunning = false;
+        calSweepDone = true;
+        return;
+      }
+      const el = dayEls[idx];
+      const dayNum = idx + 1;
+      el.classList.add("is-sweeping");
+
+      let delay = 52;
+      if (dayNum === 15) {
+        el.classList.add("is-swept-pop");
+        delay = 360;
+      } else if (dayNum === 16) {
+        el.classList.add("is-swept-pop");
+        setTimeout(() => el.classList.remove("is-sweeping"), 420);
+        calSweepRunning = false;
+        calSweepDone = true;
+        return;
+      }
+      idx += 1;
+      setTimeout(tick, delay);
+    };
+    tick();
   }
 
   /* ---------------- February 2027 Calendar ---------------- */
@@ -375,12 +462,14 @@
 
     if (instant) {
       overlay.classList.add("is-opening", "is-gone");
+      document.body.classList.add("hero-live");
       return;
     }
 
     openBtn?.classList.add("is-turning");
     setTimeout(() => {
       overlay.classList.add("is-opening");
+      document.body.classList.add("hero-live");
     }, 480);
     setTimeout(() => {
       overlay.classList.add("is-gone");
@@ -753,6 +842,22 @@
     { threshold: 0.02, rootMargin: "0px 0px -30px 0px" }
   );
   document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+  const saveDateSection = document.getElementById("save-date");
+  if (saveDateSection) {
+    const calObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            playCalendarSweep();
+            calObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.28 }
+    );
+    calObserver.observe(saveDateSection);
+  }
 
   /* ---------------- Boot ---------------- */
   const hashEl = document.getElementById("wedding-hashtag");
