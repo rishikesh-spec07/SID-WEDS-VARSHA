@@ -276,12 +276,18 @@ a {
 
 .door-left {
   left: 0;
-  border-right: 1px solid rgba(154, 124, 72, 0.28);
+  border-right: 1.5px solid rgba(184, 144, 72, 0.35);
+  background:
+    radial-gradient(circle at 80% 35%, rgba(255, 252, 244, 0.72), transparent 55%),
+    linear-gradient(135deg, #e8efe1 0%, #f4f6ea 55%, #eef2e3 100%);
 }
 
 .door-right {
   right: 0;
-  border-left: 1px solid rgba(154, 124, 72, 0.28);
+  border-left: 1.5px solid rgba(184, 144, 72, 0.35);
+  background:
+    radial-gradient(circle at 20% 35%, rgba(255, 252, 244, 0.72), transparent 55%),
+    linear-gradient(225deg, #e8efe1 0%, #f4f6ea 55%, #eef2e3 100%);
 }
 
 .door-art {
@@ -300,6 +306,40 @@ a {
 
 .door-right .door-art {
   right: 0;
+}
+
+/* On tablet/laptop: never stretch the portrait arch frame horizontally */
+@media (min-width: 720px) {
+  .door-art {
+    width: auto;
+    height: 100%;
+    max-width: none;
+    object-fit: contain;
+    background: transparent;
+  }
+
+  .door-left .door-art {
+    left: auto;
+    right: 0;
+    transform: translateX(50%);
+  }
+
+  .door-right .door-art {
+    right: auto;
+    left: 0;
+    transform: translateX(-50%);
+  }
+
+  /* Subtle antique-gold outer framing molding on wide screens */
+  .door-left::before,
+  .door-right::before {
+    content: "";
+    position: absolute;
+    inset: 22px;
+    border: 1px solid rgba(184, 144, 72, 0.28);
+    border-radius: 12px;
+    pointer-events: none;
+  }
 }
 
 .intro-overlay.is-opening .door-left {
@@ -2022,15 +2062,17 @@ body[data-lang="mr"] .note-tagline {
 
 .closing-floral-bg {
   position: absolute;
-  left: 0;
-  right: 0;
+  left: 50%;
+  transform: translateX(-50%);
   bottom: 0;
-  width: 100%;
+  width: min(100%, 560px);
   height: 220px;
   object-fit: cover;
   object-position: center bottom;
-  opacity: 0.9;
-  mask-image: linear-gradient(180deg, transparent 0%, black 42%);
+  opacity: 0.92;
+  mask-image: linear-gradient(180deg, transparent 0%, black 42%),
+    linear-gradient(90deg, transparent 0%, black 12%, black 88%, transparent 100%);
+  mask-composite: intersect;
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, black 42%);
   pointer-events: none;
 }
@@ -2316,9 +2358,18 @@ body[data-lang="mr"] .note-tagline {
   }
 
   .closing-floral-bg {
-    height: 310px;
+    height: 290px;
+    width: min(100%, 620px);
+  }
+
+  .hero-stage {
+    min-height: 100svh;
+    background: linear-gradient(180deg, #ddeaf2 0%, #f5efe2 100%);
+  }
+
+  .hero-scene-img {
     object-fit: cover;
-    object-position: center bottom;
+    object-position: center 74%;
   }
 
   .closing-footer {
