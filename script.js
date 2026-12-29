@@ -72,7 +72,9 @@
       labelWish: "A wish for us (optional)",
       submitRsvp: "Send reply",
       wishesTitle: "Warm Wishes",
-      footerClosing: "With love & blessings.",
+      finaleEyebrow: "WITH LOVE",
+      finaleFamilies: "The Tandale & Chate Families",
+      footerClosing: "We look forward to celebrating with you",
       backToTop: "Back to the beginning",
       dialogTitle: "Thank You for Your Blessings!",
       sendViaWa: "Confirm on WhatsApp",
@@ -150,6 +152,8 @@
       labelWish: "शुभेच्छा संदेश (ऐच्छिक)",
       submitRsvp: "प्रतिसाद पाठवा",
       wishesTitle: "मनापासून शुभेच्छा",
+      finaleEyebrow: "सस्नेह निमंत्रक",
+      finaleFamilies: "तांदळे व चाटे परिवार",
       footerClosing: "आपलीच उपस्थिती, हाच आमचा आशीर्वाद.",
       backToTop: "पुन्हा सुरुवातीला जा",
       dialogTitle: "आपल्या शुभेच्छांसाठी मनःपूर्वक धन्यवाद!",
@@ -1002,8 +1006,101 @@
   const hashEl = document.getElementById("wedding-hashtag");
   if (hashEl) hashEl.textContent = CFG.hashtag;
 
+  /* ---------------- Live Fireworks in Royal Night Finale ---------------- */
+  function startFinaleFireworks() {
+    const canvas = document.getElementById("fireworks-canvas");
+    const finale = document.getElementById("finale");
+    if (!canvas || !finale || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const ctx = canvas.getContext("2d");
+    let width = 0;
+    let height = 0;
+    let running = false;
+    let particles = [];
+    let nextBurst = 0;
+
+    const palettes = [
+      ["#ffe7a8", "#ffd078", "#ffab5c"],
+      ["#ffd6e8", "#f7a6c9", "#ffffff"],
+      ["#e6d4ff", "#c7a4ff", "#ffe9ba"],
+    ];
+
+    const resize = () => {
+      const rect = finale.getBoundingClientRect();
+      width = canvas.width = Math.max(1, rect.width);
+      height = canvas.height = Math.max(1, rect.height);
+    };
+
+    const spawnBurst = () => {
+      const cx = width * (0.14 + Math.random() * 0.72);
+      const cy = height * (0.11 + Math.random() * 0.34);
+      const colors = palettes[Math.floor(Math.random() * palettes.length)];
+      const count = 34 + Math.floor(Math.random() * 18);
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.14;
+        const speed = 1.15 + Math.random() * 2.15;
+        particles.push({
+          x: cx,
+          y: cy,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          life: 1,
+          decay: 0.009 + Math.random() * 0.008,
+          r: 1.3 + Math.random() * 1.4,
+          color: colors[i % colors.length],
+        });
+      }
+    };
+
+    const frame = (ts) => {
+      if (!running) return;
+      ctx.clearRect(0, 0, width, height);
+      if (ts > nextBurst) {
+        spawnBurst();
+        nextBurst = ts + 1150 + Math.random() * 1300;
+      }
+
+      particles = particles.filter((p) => p.life > 0.02);
+      for (const p of particles) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.018;
+        p.vx *= 0.985;
+        p.life -= p.decay;
+
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(frame);
+    };
+
+    window.addEventListener("resize", resize);
+    const fwObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !running) {
+            running = true;
+            resize();
+            spawnBurst();
+            setTimeout(spawnBurst, 420);
+            requestAnimationFrame(frame);
+          } else if (!entry.isIntersecting && running) {
+            running = false;
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    fwObserver.observe(finale);
+  }
+
   applyLanguage("en");
   renderWishes();
   updateCountdown();
   setInterval(updateCountdown, 1000);
+  startFinaleFireworks();
 })();

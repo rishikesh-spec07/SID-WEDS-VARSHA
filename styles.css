@@ -2015,81 +2015,160 @@ body[data-lang="mr"] .polaroid-card figcaption {
 }
 
 /* =========================================================================
-   8. Closing Floral Arch Footer
+   8. Royal Night Fireworks Finale (Reference Video Ending)
    ========================================================================= */
-.closing-footer {
+.closing-footer.finale-night {
   position: relative;
-  padding: 3.5rem 1.5rem 11rem;
+  min-height: 92svh;
+  padding: 5.5rem 1.5rem 22rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
   text-align: center;
-  background: var(--paper);
+  background: #1c1033;
+  color: #fdf6e9;
   overflow: hidden;
 }
 
-.closing-content {
-  position: relative;
-  z-index: 2;
-}
-
-.closing-lotus {
-  margin-bottom: 0.8rem;
-}
-
-.closing-line {
-  margin: 0 0 0.5rem;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.25rem;
-  color: var(--ink-soft);
-}
-
-.closing-names {
-  margin: 0 0 0.45rem;
-  display: flex;
-  align-items: baseline;
-  justify-content: center;
-  gap: 0.35rem;
-}
-
-.closing-names .serif-part {
-  font-family: var(--font-serif);
-  font-size: 1.9rem;
-  color: var(--ink);
-}
-
-.closing-names .amp-part {
-  font-family: var(--font-serif);
-  font-style: italic;
-  color: var(--gold-dark);
-}
-
-.closing-names .script-part {
-  font-family: var(--font-script);
-  font-size: 2.35rem;
-  color: var(--rani);
-}
-
-.closing-hashtag {
-  margin: 0 0 1.2rem;
-  font-size: 0.76rem;
-  letter-spacing: 0.14em;
-  color: var(--ink-muted);
-}
-
-.closing-floral-bg {
+.finale-bg-img {
   position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: 0;
-  width: min(100%, 560px);
-  height: 220px;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: center bottom;
-  opacity: 0.92;
-  mask-image: linear-gradient(180deg, transparent 0%, black 42%),
-    linear-gradient(90deg, transparent 0%, black 12%, black 88%, transparent 100%);
-  mask-composite: intersect;
-  -webkit-mask-image: linear-gradient(180deg, transparent 0%, black 42%);
+  z-index: 0;
+}
+
+.fireworks-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
   pointer-events: none;
+}
+
+.finale-sky-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    180deg,
+    rgba(22, 11, 46, 0.58) 0%,
+    rgba(28, 14, 54, 0.24) 38%,
+    rgba(28, 14, 54, 0) 64%
+  );
+  pointer-events: none;
+}
+
+.finale-content {
+  position: relative;
+  z-index: 3;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.finale-eyebrow {
+  margin: 0 0 0.7rem;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.36em;
+  text-transform: uppercase;
+  color: rgba(246, 226, 186, 0.9);
+  text-shadow: 0 2px 12px rgba(10, 4, 24, 0.65);
+}
+
+body[data-lang="mr"] .finale-eyebrow {
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.94rem;
+}
+
+.finale-names {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-script);
+  font-size: clamp(3.3rem, 11vw, 5.4rem);
+  font-weight: 400;
+  line-height: 1.05;
+  color: #fff6e5;
+  text-shadow:
+    0 0 24px rgba(243, 198, 130, 0.45),
+    0 4px 18px rgba(12, 5, 28, 0.7);
+}
+
+body[data-lang="mr"] .finale-names {
+  font-family: var(--font-deva);
+  font-size: clamp(2.3rem, 7vw, 3.6rem);
+  font-weight: 600;
+}
+
+.finale-amp {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.78em;
+  color: #f3ce88;
+  margin-inline: 0.25rem;
+}
+
+.finale-quote {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.15rem, 3vw, 1.45rem);
+  color: rgba(255, 244, 232, 0.94);
+  text-shadow: 0 2px 14px rgba(10, 4, 24, 0.7);
+}
+
+body[data-lang="mr"] .finale-quote,
+body[data-lang="mr"] .finale-families {
+  font-family: var(--font-deva);
+  font-style: normal;
+}
+
+.finale-families {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  letter-spacing: 0.08em;
+  color: #f5d8a8;
+  text-shadow: 0 2px 12px rgba(10, 4, 24, 0.7);
+}
+
+.finale-hashtag {
+  margin: 0 0 1.4rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.16em;
+  color: rgba(255, 236, 224, 0.75);
+}
+
+.finale-top-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.58rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 218, 166, 0.45);
+  background: rgba(28, 14, 52, 0.48);
+  backdrop-filter: blur(8px);
+  color: #fff6e6;
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  letter-spacing: 0.06em;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.finale-top-btn:hover {
+  background: rgba(246, 218, 166, 0.2);
+  transform: translateY(-2px);
+}
+
+@media (min-width: 900px) {
+  .closing-footer.finale-night {
+    min-height: 100svh;
+    padding: 5.5rem 2rem 26rem;
+  }
 }
 
 /* Dialogs & Toast */
