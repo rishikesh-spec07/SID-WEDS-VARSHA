@@ -994,204 +994,207 @@ body.hero-live .hero-overlay-text .bounce-4 {
 }
 
 /* =========================================================================
-   2B. Editorial Story Spread (Reference 3-Column Magazine Layout)
+   2B. "Forever Us" — Infinite Sliding Polaroid Photo Deck (Reference Video)
    ========================================================================= */
-.story-spread-section {
+.forever-section {
   padding: 4.5rem 1.5rem 5rem;
-  background: #f9f8f3;
-}
-
-.story-spread-root {
-  max-width: 1080px;
-  margin-inline: auto;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(228, 181, 186, 0.22), transparent 40%),
+    radial-gradient(circle at 82% 75%, rgba(236, 209, 148, 0.2), transparent 42%),
+    #fbf5ea;
   text-align: center;
+  overflow: hidden;
 }
 
-.spread-headline {
-  margin: 0 0 3rem;
+.forever-root {
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.forever-eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+body[data-lang="mr"] .forever-eyebrow {
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.86rem;
+}
+
+.forever-heading {
+  margin: 0 0 2.5rem;
   font-family: var(--font-serif);
-  font-size: clamp(2.1rem, 5.2vw, 3.6rem);
-  font-weight: 400;
-  letter-spacing: 0.06em;
-  color: #1f1f1e;
-  line-height: 1.1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: center;
-  gap: 0.35rem 0.65rem;
-}
-
-body[data-lang="mr"] .spread-headline {
-  font-family: var(--font-deva);
+  font-size: clamp(2.5rem, 8vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+  color: #8c2139;
   letter-spacing: 0.01em;
 }
 
-.spread-amp {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 400;
-  color: #2f2f2c;
+body[data-lang="mr"] .forever-heading {
+  font-family: var(--font-deva);
+  font-size: clamp(2.1rem, 6vw, 2.9rem);
 }
 
-.spread-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2.5rem;
-  align-items: start;
-  text-align: left;
+.polaroid-stage-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
 }
 
-/* Left Column: Soft-arch small photo + uppercase metadata */
-.spread-col-left {
+.polaroid-deck {
+  position: relative;
+  width: min(82vw, 330px);
+  height: 410px;
+  margin-inline: auto;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+@media (min-width: 720px) {
+  .polaroid-deck {
+    width: 360px;
+    height: 445px;
+  }
+}
+
+.polaroid-card {
+  position: absolute;
+  inset: 0;
+  background: #fffefa;
+  padding: 14px 14px 54px;
+  border-radius: 6px;
+  box-shadow:
+    0 22px 46px -20px rgba(48, 28, 20, 0.34),
+    0 2px 6px rgba(48, 28, 20, 0.08);
+  transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease;
+  will-change: transform, opacity;
+  user-select: none;
   display: flex;
   flex-direction: column;
-  align-items: center;
 }
 
-.spread-mini-arch {
-  width: min(100%, 270px);
-  aspect-ratio: 1 / 1.02;
-  border-radius: 135px 135px 14px 14px;
-  overflow: hidden;
-  background: #eceae3;
-  margin-bottom: 1.4rem;
-}
-
-.spread-mini-arch img {
+.polaroid-card img {
   width: 100%;
-  height: 100%;
+  flex: 1;
+  min-height: 0;
   object-fit: cover;
-  object-position: 48% 18%;
+  border-radius: 2px;
+  pointer-events: none;
+  background: #f0ebe2;
 }
 
-.spread-meta {
-  width: min(100%, 270px);
-  margin: 0;
+.polaroid-card figcaption {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+  height: 54px;
   display: grid;
-  gap: 0.45rem;
-}
-
-.spread-meta div {
-  display: grid;
-  grid-template-columns: 78px minmax(0, 1fr);
-  gap: 0.65rem;
-  align-items: baseline;
-}
-
-.spread-meta dt {
-  font-size: 0.66rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  color: #252522;
-}
-
-.spread-meta dd {
-  margin: 0;
-  font-size: 0.68rem;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  color: #5c5b56;
-}
-
-body[data-lang="mr"] .spread-meta dt,
-body[data-lang="mr"] .spread-meta dd {
-  font-family: var(--font-deva);
-  font-size: 0.82rem;
+  place-items: center;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #7d2438;
   letter-spacing: 0.01em;
 }
 
-/* Center Column: Tall Editorial B&W Portrait (color reveals on hover) */
-.spread-col-center {
-  display: flex;
-  justify-content: center;
-}
-
-.spread-hero-frame {
-  width: min(100%, 380px);
-  aspect-ratio: 3 / 4;
-  border-radius: 8px;
-  overflow: hidden;
-  background: #e9e7e2;
-  box-shadow: 0 22px 48px -28px rgba(24, 24, 22, 0.3);
-}
-
-.spread-hero-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 48% 20%;
-  filter: grayscale(100%) contrast(1.06);
-  transition: filter 0.6s ease, transform 0.7s ease;
-}
-
-.spread-hero-frame:hover img {
-  filter: grayscale(0%) contrast(1.02);
-  transform: scale(1.02);
-}
-
-/* Right Column: "THE STORY" Editorial Narrative */
-.spread-col-right {
-  max-width: 300px;
-  margin-inline: auto;
-}
-
-.spread-story-label {
-  margin: 0 0 1.05rem;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  color: #1f1f1d;
-}
-
-body[data-lang="mr"] .spread-story-label {
-  font-family: var(--font-deva);
-  font-size: 0.9rem;
-  letter-spacing: 0.03em;
-}
-
-.spread-story-text {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.08rem;
-  line-height: 1.75;
-  color: #343430;
-}
-
-body[data-lang="mr"] .spread-story-text {
+body[data-lang="mr"] .polaroid-card figcaption {
   font-family: var(--font-deva);
   font-size: 0.96rem;
-  line-height: 1.85;
 }
 
-@media (min-width: 900px) {
-  .story-spread-section {
-    padding: 5.5rem 2.5rem 6rem;
-  }
+/* Stacked deck positions */
+.polaroid-card[data-pos="0"] {
+  z-index: 5;
+  transform: translate3d(0, 0, 0) rotate(-2deg) scale(1);
+  opacity: 1;
+}
 
-  .spread-headline {
-    margin-bottom: 3.75rem;
-  }
+.polaroid-card[data-pos="1"] {
+  z-index: 4;
+  transform: translate3d(14px, 8px, 0) rotate(3.5deg) scale(0.95);
+  opacity: 0.96;
+}
 
-  .spread-grid {
-    grid-template-columns: 270px minmax(0, 1fr) 265px;
-    gap: 2.75rem;
-    align-items: start;
-  }
+.polaroid-card[data-pos="2"] {
+  z-index: 3;
+  transform: translate3d(-14px, 14px, 0) rotate(-5deg) scale(0.91);
+  opacity: 0.9;
+}
 
-  .spread-col-left {
-    align-items: flex-start;
-  }
+.polaroid-card[data-pos="3"],
+.polaroid-card[data-pos="4"] {
+  z-index: 2;
+  transform: translate3d(8px, 18px, 0) rotate(2deg) scale(0.87);
+  opacity: 0.7;
+}
 
-  .spread-col-right {
-    margin-inline: 0;
-    padding-top: 0.25rem;
-  }
+/* Slide-out transition when advancing */
+.polaroid-card.is-sliding-out {
+  z-index: 6;
+  transform: translate3d(-118%, -14px, 0) rotate(-14deg) scale(0.96);
+  opacity: 0;
+}
 
-  .spread-hero-frame {
-    width: 100%;
-    max-width: 410px;
-  }
+.deck-nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(140, 33, 57, 0.25);
+  background: rgba(255, 253, 248, 0.92);
+  color: #8c2139;
+  font-size: 1.45rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px -10px rgba(48, 24, 24, 0.25);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.deck-nav-btn:hover {
+  background: #fff;
+  transform: scale(1.06);
+}
+
+.deck-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 2.2rem;
+}
+
+.deck-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background: rgba(140, 33, 57, 0.24);
+  cursor: pointer;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.deck-dot.is-active {
+  width: 24px;
+  background: #8c2139;
+}
+
+.deck-hint {
+  margin: 0.75rem 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--ink-muted);
 }
 
 /* Live Calendar Date Sweep Effect (1 → 15 → 16) */

@@ -246,71 +246,169 @@
     renderJharokhas();
   }
 
-  /* ---------------- Editorial Story Spread (Reference 3-Column Magazine Layout) ---------------- */
+  /* ---------------- "Forever Us" — Infinite Sliding Polaroid Stack ---------------- */
+  let deckTimer = null;
+  let deckIndex = 0;
+
   function renderCoupleNotes() {
     const grid = document.getElementById("couple-notes-grid");
     if (!grid) return;
+    if (deckTimer) {
+      clearInterval(deckTimer);
+      deckTimer = null;
+    }
+
     const isMr = currentLang === "mr";
+    const eyebrow = isMr ? "आमची कथा" : "OUR STORY";
+    const heading = isMr ? "कायमचे सोबती" : "Forever Us";
+    const hint = isMr ? "पुढचा फोटो पाहण्यासाठी टॅप करा" : "Tap or swipe for memories";
 
-    const headlineLeft = isMr ? CFG.groom.firstNameMr : CFG.groom.firstName.toUpperCase();
-    const headlineRight = isMr ? CFG.bride.firstNameMr : CFG.bride.firstName.toUpperCase();
+    const slides = [
+      {
+        src: "assets/hero-couple.jpg?v=7",
+        pos: "54% 22%",
+        capEn: "Two souls, one forever",
+        capMr: "दोन मने, एक अतुट बंधन",
+      },
+      {
+        src: "assets/couple-bouquet.jpg?v=6",
+        pos: "48% 18%",
+        capEn: "Hand in hand, always",
+        capMr: "हातात हात, आयुष्यभराची साथ",
+      },
+      {
+        src: "assets/couple-pillar.jpg",
+        pos: "48% 18%",
+        capEn: "Memories together • 26 July 2026",
+        capMr: "साक्षगंध आठवणी • २६ जुलै २०२६",
+      },
+      {
+        src: "assets/groom.jpg",
+        pos: "50% 24%",
+        capEn: "Siddharth Tandale",
+        capMr: "चि. सिद्धार्थ तांदळे",
+      },
+      {
+        src: "assets/bride.jpg?v=4",
+        pos: "48% 16%",
+        capEn: "Varsha Chate",
+        capMr: "चि. सौ. कां. वर्षा चाटे",
+      },
+    ];
 
-    const metaRows = isMr
-      ? [
-          ["तारीख", "१६ फेब्रुवारी २०२७"],
-          ["हळद", "१५ फेब्रुवारी २०२७"],
-          ["ठिकाण", "खडगाव, महाराष्ट्र"],
-          ["स्थळ", "द गजराज पॅलेस"],
-        ]
-      : [
-          ["DATE", "FEBRUARY 16, 2027"],
-          ["HALDI", "FEBRUARY 15, 2027"],
-          ["LOCATION", "KHADGAON, MAHARASHTRA"],
-          ["VENUE", "THE GAJRAJ PALACE"],
-        ];
-
-    const storyHeading = isMr ? "आमची कथा" : "THE STORY";
-    const storyText = isMr
-      ? "श्री. सुनील तांदळे आणि श्री. किसन चाटे या दोन प्रेमळ कुटुंबांच्या आशीर्वादाने सिद्धार्थ आणि वर्षा एका सुंदर नव्या प्रवासाची सुरुवात करत आहेत. २६ जुलै २०२६ रोजीच्या साक्षगंध सोहळ्याने या नात्यावर प्रेमाची मोहोर उमटली, आणि आता १५–१६ फेब्रुवारी २०२७ रोजी द गजराज पॅलेस येथे आपल्या उपस्थितीने हा सोहळा अधिकच अविस्मरणीय व्हावा हीच मनापासून इच्छा."
-      : "With the warm blessings of the Tandale and Chate families, Siddharth (son of Mr. Sunil Tandale) and Varsha (daughter of Mr. Kisan Chate) are beginning a timeless chapter together. What began with a joyful engagement on 26 July 2026 now unfolds across two unforgettable days of turmeric, music, and celebration at The Gajraj Palace on 15 & 16 February 2027 — a gathering meant to be remembered forever.";
+    deckIndex = deckIndex % slides.length;
 
     grid.innerHTML = `
-      <h2 class="spread-headline">
-        <span>${headlineLeft}</span>
-        <em class="spread-amp">&amp;</em>
-        <span>${headlineRight}</span>
-      </h2>
-
-      <div class="spread-grid">
-        <div class="spread-col-left">
-          <div class="spread-mini-arch">
-            <img src="assets/couple-pillar.jpg" alt="Siddharth and Varsha" loading="lazy" />
-          </div>
-          <dl class="spread-meta">
-            ${metaRows
-              .map(
-                ([label, val]) => `
-              <div>
-                <dt>${label}</dt>
-                <dd>${val}</dd>
-              </div>`
-              )
-              .join("")}
-          </dl>
+      <p class="forever-eyebrow">${eyebrow}</p>
+      <h2 class="forever-heading">${heading}</h2>
+      <div class="polaroid-stage-wrap">
+        <button type="button" class="deck-nav-btn" id="deck-prev" aria-label="Previous photo">‹</button>
+        <div class="polaroid-deck" id="polaroid-deck" role="region" aria-label="Forever Us photo slideshow">
+          ${slides
+            .map(
+              (s, i) => `
+            <figure class="polaroid-card" data-idx="${i}" data-pos="${(i - deckIndex + slides.length) % slides.length}">
+              <img src="${s.src}" alt="${isMr ? s.capMr : s.capEn}" style="object-position:${s.pos}" loading="lazy" />
+              <figcaption>${isMr ? s.capMr : s.capEn}</figcaption>
+            </figure>`
+            )
+            .join("")}
         </div>
-
-        <div class="spread-col-center">
-          <div class="spread-hero-frame">
-            <img src="assets/couple-bouquet.jpg?v=6" alt="Siddharth and Varsha walking hand in hand" loading="lazy" />
-          </div>
-        </div>
-
-        <div class="spread-col-right">
-          <p class="spread-story-label">${storyHeading}</p>
-          <p class="spread-story-text">${storyText}</p>
-        </div>
+        <button type="button" class="deck-nav-btn" id="deck-next" aria-label="Next photo">›</button>
       </div>
+      <div class="deck-dots" id="deck-dots">
+        ${slides
+          .map(
+            (_, i) =>
+              `<button type="button" class="deck-dot${i === deckIndex ? " is-active" : ""}" data-go="${i}" aria-label="Show photo ${i + 1}"></button>`
+          )
+          .join("")}
+      </div>
+      <p class="deck-hint">${hint}</p>
     `;
+
+    const deck = document.getElementById("polaroid-deck");
+    const cards = [...grid.querySelectorAll(".polaroid-card")];
+    const dots = [...grid.querySelectorAll(".deck-dot")];
+    let sliding = false;
+
+    const updatePositions = () => {
+      cards.forEach((card, i) => {
+        card.dataset.pos = String((i - deckIndex + slides.length) % slides.length);
+      });
+      dots.forEach((dot, i) => dot.classList.toggle("is-active", i === deckIndex));
+    };
+
+    const advance = (dir = 1) => {
+      if (sliding) return;
+      sliding = true;
+      const topCard = cards[deckIndex];
+      if (dir === 1 && topCard) {
+        topCard.classList.add("is-sliding-out");
+        setTimeout(() => {
+          deckIndex = (deckIndex + 1) % slides.length;
+          topCard.classList.remove("is-sliding-out");
+          updatePositions();
+          sliding = false;
+        }, 420);
+      } else {
+        deckIndex = (deckIndex - 1 + slides.length) % slides.length;
+        updatePositions();
+        setTimeout(() => {
+          sliding = false;
+        }, 260);
+      }
+    };
+
+    const resetAuto = () => {
+      if (deckTimer) clearInterval(deckTimer);
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        deckTimer = setInterval(() => advance(1), 3200);
+      }
+    };
+
+    document.getElementById("deck-next")?.addEventListener("click", () => {
+      advance(1);
+      resetAuto();
+    });
+    document.getElementById("deck-prev")?.addEventListener("click", () => {
+      advance(-1);
+      resetAuto();
+    });
+    deck?.addEventListener("click", () => {
+      advance(1);
+      resetAuto();
+    });
+    dots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        deckIndex = Number(dot.dataset.go) || 0;
+        updatePositions();
+        resetAuto();
+      });
+    });
+
+    // Touch swipe support
+    let startX = 0;
+    deck?.addEventListener(
+      "touchstart",
+      (e) => {
+        startX = e.touches[0].clientX;
+      },
+      { passive: true }
+    );
+    deck?.addEventListener(
+      "touchend",
+      (e) => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 38) {
+          advance(dx < 0 ? 1 : -1);
+          resetAuto();
+        }
+      },
+      { passive: true }
+    );
+
+    resetAuto();
   }
 
   /* ---------------- Live Calendar Sweep (1 → 15 → 16) ---------------- */
