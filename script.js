@@ -30,6 +30,8 @@
       groomFatherName: "Mr. Sunil Tandale",
       groomCardLabel: "THE GROOM",
       brideCardLabel: "THE BRIDE",
+      meetPrefix: "Meet",
+      theCoupleWord: "the couple",
       savePrefix: "Save",
       theDateWord: "the date",
       febFull: "February",
@@ -106,6 +108,8 @@
       groomFatherName: "श्री. सुनील तांदळे",
       groomCardLabel: "वर परिचय",
       brideCardLabel: "वधू परिचय",
+      meetPrefix: "वर वधू",
+      theCoupleWord: "परिचय",
       savePrefix: "शुभ",
       theDateWord: "तारखा",
       febFull: "फेब्रुवारी",
@@ -242,47 +246,60 @@
     renderJharokhas();
   }
 
-  /* ---------------- Meet the Couple: Orbiting Comment Cards ---------------- */
+  /* ---------------- Meet the Couple: Editorial Introduction Cards ---------------- */
   function renderCoupleNotes() {
     const grid = document.getElementById("couple-notes-grid");
     if (!grid) return;
     const isMr = currentLang === "mr";
     const dict = I18N[currentLang];
 
-    const buildCard = (person, roleLabel, tiltClass, photoClass) => {
+    const buildCard = (person, roleLabel, relLabel, fatherName, reverseClass, photoClass) => {
       const notes = (isMr ? person.notesMr : person.notesEn) || [];
       if (notes.length < 6) return "";
       const fullName = isMr ? person.fullNameMr : person.fullName;
       const tagline = isMr ? person.taglineMr : person.taglineEn;
+      const traitsHtml = notes
+        .map((note) => `<li><span class="trait-dot" aria-hidden="true">◆</span><span>${note}</span></li>`)
+        .join("");
+
       return `
-        <article class="note-profile-card ${tiltClass}">
-          <p class="note-role">${roleLabel}</p>
-          <h3 class="note-name">${fullName}</h3>
-          <p class="note-tagline">${tagline}</p>
-
-          <div class="note-top-pills">
-            <span class="note-chip">${notes[0]}</span>
-            <span class="note-chip">${notes[1]}</span>
-          </div>
-
-          <div class="note-orbit-stage">
-            <span class="note-chip orbit-note orbit-tl">${notes[2]}</span>
-            <span class="note-chip orbit-note orbit-tr">${notes[3]}</span>
-            <div class="orbit-ring">
-              <div class="orbit-photo-wrap">
-                <img src="${person.photo}" alt="${fullName}" class="${photoClass}" loading="lazy" />
-              </div>
+        <article class="intro-profile-card ${reverseClass}">
+          <div class="intro-profile-media">
+            <div class="intro-arch-frame">
+              <img src="${person.photo}" alt="${fullName}" class="${photoClass}" loading="lazy" />
             </div>
-            <span class="note-chip orbit-note orbit-bl">${notes[4]}</span>
-            <span class="note-chip orbit-note orbit-br">${notes[5]}</span>
+          </div>
+          <div class="intro-profile-body">
+            <p class="intro-role">${roleLabel}</p>
+            <h3 class="intro-name">${fullName}</h3>
+            <p class="intro-tagline">${tagline}</p>
+            <div class="intro-divider" aria-hidden="true"></div>
+            <p class="intro-parent">${relLabel} <strong>${fatherName}</strong></p>
+            <ul class="intro-traits">
+              ${traitsHtml}
+            </ul>
           </div>
         </article>`;
     };
 
-    // Groom FIRST, Bride SECOND
+    // Groom FIRST, Bride SECOND (alternating editorial layout on desktop)
     grid.innerHTML =
-      buildCard(CFG.groom, dict.groomCardLabel, "tilt-left", "portrait-groom") +
-      buildCard(CFG.bride, dict.brideCardLabel, "tilt-right", "portrait-bride");
+      buildCard(
+        CFG.groom,
+        dict.groomCardLabel,
+        dict.sonOf,
+        dict.groomFatherName,
+        "",
+        "portrait-groom"
+      ) +
+      buildCard(
+        CFG.bride,
+        dict.brideCardLabel,
+        dict.daughterOf,
+        dict.brideFatherName,
+        "is-reversed",
+        "portrait-bride"
+      );
   }
 
   /* ---------------- Live Calendar Sweep (1 → 15 → 16) ---------------- */
