@@ -246,41 +246,70 @@
     renderJharokhas();
   }
 
-  /* ---------------- Meet the Couple: Pure Royal Portrait Showcase ---------------- */
+  /* ---------------- Editorial Story Spread (Reference 3-Column Magazine Layout) ---------------- */
   function renderCoupleNotes() {
     const grid = document.getElementById("couple-notes-grid");
     if (!grid) return;
     const isMr = currentLang === "mr";
-    const dict = I18N[currentLang];
 
-    const buildPortrait = (person, roleLabel, relLabel, fatherName, photoClass) => {
-      const displayName = isMr
-        ? `${person.titleMr} ${person.fullNameMr}`
-        : person.fullName;
-      return `
-        <article class="royal-portrait-card">
-          <div class="royal-arch-frame">
-            <img src="${person.photo}" alt="${person.fullName}" class="${photoClass}" loading="lazy" />
-          </div>
-          <p class="royal-role">${roleLabel}</p>
-          <h3 class="royal-name">${displayName}</h3>
-          <div class="royal-ornament" aria-hidden="true"><span></span><i>◆</i><span></span></div>
-          <p class="royal-parent">${relLabel}<br/><strong>${fatherName}</strong></p>
-        </article>`;
-    };
+    const headlineLeft = isMr ? CFG.groom.firstNameMr : CFG.groom.firstName.toUpperCase();
+    const headlineRight = isMr ? CFG.bride.firstNameMr : CFG.bride.firstName.toUpperCase();
 
-    const closingQuote = isMr
-      ? "दोन कुटुंबांचे हे मंगल मिलन, एका सुंदर आयुष्याची नवी सुरुवात."
-      : "Two families united in love, stepping gracefully into forever.";
+    const metaRows = isMr
+      ? [
+          ["तारीख", "१६ फेब्रुवारी २०२७"],
+          ["हळद", "१५ फेब्रुवारी २०२७"],
+          ["ठिकाण", "खडगाव, महाराष्ट्र"],
+          ["स्थळ", "द गजराज पॅलेस"],
+        ]
+      : [
+          ["DATE", "FEBRUARY 16, 2027"],
+          ["HALDI", "FEBRUARY 15, 2027"],
+          ["LOCATION", "KHADGAON, MAHARASHTRA"],
+          ["VENUE", "THE GAJRAJ PALACE"],
+        ];
 
-    // Groom FIRST, Bride SECOND
+    const storyHeading = isMr ? "आमची कथा" : "THE STORY";
+    const storyText = isMr
+      ? "श्री. सुनील तांदळे आणि श्री. किसन चाटे या दोन प्रेमळ कुटुंबांच्या आशीर्वादाने सिद्धार्थ आणि वर्षा एका सुंदर नव्या प्रवासाची सुरुवात करत आहेत. २६ जुलै २०२६ रोजीच्या साक्षगंध सोहळ्याने या नात्यावर प्रेमाची मोहोर उमटली, आणि आता १५–१६ फेब्रुवारी २०२७ रोजी द गजराज पॅलेस येथे आपल्या उपस्थितीने हा सोहळा अधिकच अविस्मरणीय व्हावा हीच मनापासून इच्छा."
+      : "With the warm blessings of the Tandale and Chate families, Siddharth (son of Mr. Sunil Tandale) and Varsha (daughter of Mr. Kisan Chate) are beginning a timeless chapter together. What began with a joyful engagement on 26 July 2026 now unfolds across two unforgettable days of turmeric, music, and celebration at The Gajraj Palace on 15 & 16 February 2027 — a gathering meant to be remembered forever.";
+
     grid.innerHTML = `
-      <div class="royal-pair">
-        ${buildPortrait(CFG.groom, dict.groomCardLabel, dict.sonOf, dict.groomFatherName, "portrait-groom")}
-        <div class="royal-amp" aria-hidden="true">&amp;</div>
-        ${buildPortrait(CFG.bride, dict.brideCardLabel, dict.daughterOf, dict.brideFatherName, "portrait-bride")}
+      <h2 class="spread-headline">
+        <span>${headlineLeft}</span>
+        <em class="spread-amp">&amp;</em>
+        <span>${headlineRight}</span>
+      </h2>
+
+      <div class="spread-grid">
+        <div class="spread-col-left">
+          <div class="spread-mini-arch">
+            <img src="assets/couple-pillar.jpg" alt="Siddharth and Varsha" loading="lazy" />
+          </div>
+          <dl class="spread-meta">
+            ${metaRows
+              .map(
+                ([label, val]) => `
+              <div>
+                <dt>${label}</dt>
+                <dd>${val}</dd>
+              </div>`
+              )
+              .join("")}
+          </dl>
+        </div>
+
+        <div class="spread-col-center">
+          <div class="spread-hero-frame">
+            <img src="assets/couple-bouquet.jpg?v=6" alt="Siddharth and Varsha walking hand in hand" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="spread-col-right">
+          <p class="spread-story-label">${storyHeading}</p>
+          <p class="spread-story-text">${storyText}</p>
+        </div>
       </div>
-      <p class="royal-quote">${closingQuote}</p>
     `;
   }
 
