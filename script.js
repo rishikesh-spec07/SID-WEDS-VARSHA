@@ -246,60 +246,42 @@
     renderJharokhas();
   }
 
-  /* ---------------- Meet the Couple: Editorial Introduction Cards ---------------- */
+  /* ---------------- Meet the Couple: Pure Royal Portrait Showcase ---------------- */
   function renderCoupleNotes() {
     const grid = document.getElementById("couple-notes-grid");
     if (!grid) return;
     const isMr = currentLang === "mr";
     const dict = I18N[currentLang];
 
-    const buildCard = (person, roleLabel, relLabel, fatherName, reverseClass, photoClass) => {
-      const notes = (isMr ? person.notesMr : person.notesEn) || [];
-      if (notes.length < 6) return "";
-      const fullName = isMr ? person.fullNameMr : person.fullName;
-      const tagline = isMr ? person.taglineMr : person.taglineEn;
-      const traitsHtml = notes
-        .map((note) => `<li><span class="trait-dot" aria-hidden="true">◆</span><span>${note}</span></li>`)
-        .join("");
-
+    const buildPortrait = (person, roleLabel, relLabel, fatherName, photoClass) => {
+      const displayName = isMr
+        ? `${person.titleMr} ${person.fullNameMr}`
+        : person.fullName;
       return `
-        <article class="intro-profile-card ${reverseClass}">
-          <div class="intro-profile-media">
-            <div class="intro-arch-frame">
-              <img src="${person.photo}" alt="${fullName}" class="${photoClass}" loading="lazy" />
-            </div>
+        <article class="royal-portrait-card">
+          <div class="royal-arch-frame">
+            <img src="${person.photo}" alt="${person.fullName}" class="${photoClass}" loading="lazy" />
           </div>
-          <div class="intro-profile-body">
-            <p class="intro-role">${roleLabel}</p>
-            <h3 class="intro-name">${fullName}</h3>
-            <p class="intro-tagline">${tagline}</p>
-            <div class="intro-divider" aria-hidden="true"></div>
-            <p class="intro-parent">${relLabel} <strong>${fatherName}</strong></p>
-            <ul class="intro-traits">
-              ${traitsHtml}
-            </ul>
-          </div>
+          <p class="royal-role">${roleLabel}</p>
+          <h3 class="royal-name">${displayName}</h3>
+          <div class="royal-ornament" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+          <p class="royal-parent">${relLabel}<br/><strong>${fatherName}</strong></p>
         </article>`;
     };
 
-    // Groom FIRST, Bride SECOND (alternating editorial layout on desktop)
-    grid.innerHTML =
-      buildCard(
-        CFG.groom,
-        dict.groomCardLabel,
-        dict.sonOf,
-        dict.groomFatherName,
-        "",
-        "portrait-groom"
-      ) +
-      buildCard(
-        CFG.bride,
-        dict.brideCardLabel,
-        dict.daughterOf,
-        dict.brideFatherName,
-        "is-reversed",
-        "portrait-bride"
-      );
+    const closingQuote = isMr
+      ? "दोन कुटुंबांचे हे मंगल मिलन, एका सुंदर आयुष्याची नवी सुरुवात."
+      : "Two families united in love, stepping gracefully into forever.";
+
+    // Groom FIRST, Bride SECOND
+    grid.innerHTML = `
+      <div class="royal-pair">
+        ${buildPortrait(CFG.groom, dict.groomCardLabel, dict.sonOf, dict.groomFatherName, "portrait-groom")}
+        <div class="royal-amp" aria-hidden="true">&amp;</div>
+        ${buildPortrait(CFG.bride, dict.brideCardLabel, dict.daughterOf, dict.brideFatherName, "portrait-bride")}
+      </div>
+      <p class="royal-quote">${closingQuote}</p>
+    `;
   }
 
   /* ---------------- Live Calendar Sweep (1 → 15 → 16) ---------------- */
