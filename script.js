@@ -770,11 +770,10 @@
     return div.innerHTML;
   }
 
-  function renderWishes(remoteWishes) {
+  function renderWishes() {
     const list = document.getElementById("wishes-list");
     if (!list) return;
-    const wishes = Array.isArray(remoteWishes) && remoteWishes.length ? remoteWishes : loadWishes();
-    list.innerHTML = wishes
+    list.innerHTML = defaultWishes
       .map(
         (w) => `
         <article class="wish-item">
@@ -786,21 +785,6 @@
         </article>`
       )
       .join("");
-  }
-
-  async function fetchSheetWishes() {
-    const url = CFG.rsvp?.googleSheetWebhookUrl;
-    if (!url) return;
-    try {
-      const res = await fetch(url);
-      if (!res.ok) return;
-      const rows = await res.json();
-      if (Array.isArray(rows) && rows.length) {
-        renderWishes([...rows, ...defaultWishes]);
-      }
-    } catch {
-      // Fall back silently to local wishes
-    }
   }
 
   async function submitToGoogleSheet(payload) {
@@ -844,12 +828,7 @@
         ? "सिद्धार्थ आणि वर्षा यांना सुखी वैवाहिक जीवनासाठी मनःपूर्वक शुभेच्छा!"
         : "Wishing Siddharth & Varsha a lifetime filled with love, joy, and blessings!");
 
-    const wishes = loadWishes();
-    wishes.unshift({ name, attending: `${guests} • ${attending}`, wish: finalWish });
-    saveWishes(wishes);
-    renderWishes();
-
-    // Send live copy to Google Sheets if configured
+    // Send RSVP privately to Google Sheets (keep Warm Wishes showing only host families)
     submitToGoogleSheet({ name, guests, attending, wish: finalWish });
 
     if (dialogSummary) {
@@ -927,7 +906,6 @@
 
   applyLanguage("en");
   renderWishes();
-  fetchSheetWishes();
   updateCountdown();
   setInterval(updateCountdown, 1000);
 })();
