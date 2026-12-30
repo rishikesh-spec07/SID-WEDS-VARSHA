@@ -81,8 +81,8 @@ window.WEDDING_CONFIG = {
       dayMr: "सोमवार",
       timeEn: "Time to be updated soon",
       timeMr: "वेळ लवकरच कळविण्यात येईल",
-      venueEn: "The Gajraj Palace, Ausa Ring Rd, near Podar School, Khadgaon, Maharashtra 413531",
-      venueMr: "द गजराज पॅलेस, औसा रिंग रोड, पोदार स्कूल जवळ, खडगाव, महाराष्ट्र ४१३५३१",
+      venueEn: "The Gajraj Palace, Ausa Ring Rd, near Podar School, Khadgaon, Latur, Maharashtra 413531",
+      venueMr: "द गजराज पॅलेस, औसा रिंग रोड, पोदार स्कूल जवळ, खडगाव, लातूर, महाराष्ट्र ४१३५३१",
       mapUrl: "https://www.google.com/maps/dir//The+Gajraj+Palace,+Ausa+Ring+Rd,+near+Podar+School,+Khadgaon,+Maharashtra+413531/@18.5858461,73.8295808,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bcf818a891e4463:0x33603e35004568d5!2m2!1d76.5498943!2d18.3890669?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
       image: "assets/haldi-marigold-arch.jpg",
       icsStart: "20270215T043000Z",
@@ -100,8 +100,8 @@ window.WEDDING_CONFIG = {
       dayMr: "मंगळवार",
       timeEn: "Muhurat time to be updated soon",
       timeMr: "शुभ मुहूर्त लवकरच कळविण्यात येईल",
-      venueEn: "The Gajraj Palace, Ausa Ring Rd, near Podar School, Khadgaon, Maharashtra 413531",
-      venueMr: "द गजराज पॅलेस, औसा रिंग रोड, पोदार स्कूल जवळ, खडगाव, महाराष्ट्र ४१३५३१",
+      venueEn: "The Gajraj Palace, Ausa Ring Rd, near Podar School, Khadgaon, Latur, Maharashtra 413531",
+      venueMr: "द गजराज पॅलेस, औसा रिंग रोड, पोदार स्कूल जवळ, खडगाव, लातूर, महाराष्ट्र ४१३५३१",
       mapUrl: "https://www.google.com/maps/dir//The+Gajraj+Palace,+Ausa+Ring+Rd,+near+Podar+School,+Khadgaon,+Maharashtra+413531/@18.5858461,73.8295808,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bcf818a891e4463:0x33603e35004568d5!2m2!1d76.5498943!2d18.3890669?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
       image: "assets/gajraj-palace.jpg",
       icsStart: "20270216T050000Z",
@@ -112,9 +112,9 @@ window.WEDDING_CONFIG = {
     statusEn: "The Gajraj Palace",
     statusMr: "द गजराज पॅलेस",
     descriptionEn:
-      "Ausa Ring Rd, near Podar School, Khadgaon, Maharashtra 413531",
+      "Ausa Ring Rd, near Podar School, Khadgaon, Latur, Maharashtra 413531",
     descriptionMr:
-      "औसा रिंग रोड, पोदार स्कूल जवळ, खडगाव, महाराष्ट्र ४१३५३१",
+      "औसा रिंग रोड, पोदार स्कूल जवळ, खडगाव, लातूर, महाराष्ट्र ४१३५३१",
     mapUrl: "https://www.google.com/maps/dir//The+Gajraj+Palace,+Ausa+Ring+Rd,+near+Podar+School,+Khadgaon,+Maharashtra+413531/@18.5858461,73.8295808,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bcf818a891e4463:0x33603e35004568d5!2m2!1d76.5498943!2d18.3890669?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
   },
   rsvp: {
