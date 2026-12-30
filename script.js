@@ -269,34 +269,22 @@
 
     const slides = [
       {
-        src: "assets/hero-couple.jpg?v=7",
-        pos: "54% 22%",
+        src: "assets/forever-1.jpg?v=21",
+        pos: "48% 18%",
         capEn: "Two souls, one forever",
         capMr: "दोन मने, एक अतुट बंधन",
       },
       {
-        src: "assets/couple-bouquet.jpg?v=6",
-        pos: "48% 18%",
-        capEn: "Hand in hand, always",
-        capMr: "हातात हात, आयुष्यभराची साथ",
-      },
-      {
-        src: "assets/couple-pillar.jpg",
-        pos: "48% 18%",
-        capEn: "Memories together • 26 July 2026",
-        capMr: "साक्षगंध आठवणी • २६ जुलै २०२६",
-      },
-      {
-        src: "assets/groom.jpg",
-        pos: "50% 24%",
-        capEn: "Siddharth Tandale",
-        capMr: "चि. सिद्धार्थ तांदळे",
-      },
-      {
-        src: "assets/bride.jpg?v=4",
+        src: "assets/forever-2.jpg?v=21",
         pos: "48% 16%",
-        capEn: "Varsha Chate",
-        capMr: "चि. सौ. कां. वर्षा चाटे",
+        capEn: "Caught in our favourite smile",
+        capMr: "तुझ्या हसण्यातच माझा आनंद",
+      },
+      {
+        src: "assets/forever-3.jpg?v=21",
+        pos: "50% 14%",
+        capEn: "Memories together, always",
+        capMr: "कायमस्वरूपी गोड आठवणी",
       },
     ];
 
