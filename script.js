@@ -7,11 +7,11 @@
   const I18N = {
     en: {
       shubhVivah: "शुभ विवाह",
-      doorMeta: "15–16 February 2027 • Khadgaon",
+      doorMeta: "15 Feb (7:00 PM) & 16 Feb 2027 (12:58 PM) • Latur",
       turnFlower: "Turn the flower",
       skipOpening: "Skip opening",
       saveTheDateUpper: "|| श्री गणेशाय नमः ||",
-      heroSubDate: "16 February 2027 • The Gajraj Palace",
+      heroSubDate: "16 February 2027 • 12:58 PM • The Gajraj Palace",
       scrollDown: "Scroll",
       navHome: "Home",
       navInvite: "Our Invitation",
@@ -90,11 +90,11 @@
     },
     mr: {
       shubhVivah: "शुभ विवाह",
-      doorMeta: "१५–१६ फेब्रुवारी २०२७ • खडगाव",
+      doorMeta: "१५ फेब्रु. (सायं. ७:००) व १६ फेब्रु. २०२७ (दु. १२:५८) • लातूर",
       turnFlower: "फूल फिरवा",
       skipOpening: "पुढे जा",
       saveTheDateUpper: "|| श्री गणेशाय नमः ||",
-      heroSubDate: "१६ फेब्रुवारी २०२७ • द गजराज पॅलेस",
+      heroSubDate: "१६ फेब्रुवारी २०२७ • दु. १२:५८ वा. • द गजराज पॅलेस",
       scrollDown: "खाली पहा",
       navHome: "मुख्य पृष्ठ",
       navInvite: "आमचे निमंत्रण",
