@@ -907,13 +907,13 @@ body.hero-live .hero-overlay-text .bounce-4 {
   border: 2px solid #fffdf8;
 }
 
-/* Careful portrait framing for NEW bride & groom photos */
+/* Centered close-up square portraits */
 .portrait-bride {
-  object-position: 48% 16%;
+  object-position: 50% 44%;
 }
 
 .portrait-groom {
-  object-position: 50% 24%;
+  object-position: 50% 42%;
 }
 
 .person-first {

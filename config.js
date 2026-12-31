@@ -17,7 +17,7 @@ window.WEDDING_CONFIG = {
     fatherNameMr: "श्री. सुनील तांदळे",
     motherNameEn: "Mrs. Nutan Tandale",
     motherNameMr: "सौ. नूतन तांदळे",
-    photo: "assets/groom.jpg",
+    photo: "assets/groom.jpg?v=27",
     taglineEn: "Calm outside. Big heart inside.",
     taglineMr: "शांत स्वभाव, मनाने मोठा आणि काळजी घेणारा.",
     notesEn: [
@@ -49,7 +49,7 @@ window.WEDDING_CONFIG = {
     fatherNameMr: "श्री. किसन चाटे",
     motherNameEn: "Mrs. Anusaya Chate",
     motherNameMr: "सौ. अनुसया चाटे",
-    photo: "assets/bride.jpg?v=4",
+    photo: "assets/bride.jpg?v=27",
     taglineEn: "Shy for five minutes. A full podcast after that.",
     taglineMr: "पहिली पाच मिनिटं शांत, नंतर न थांबणारा गप्पांचा पाऊस!",
     notesEn: [
