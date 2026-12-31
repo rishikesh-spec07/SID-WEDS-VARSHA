@@ -113,29 +113,23 @@
       top: 50%;
       transform: translate(-50%, -50%);
       z-index: 3;
-      width: 30mm;
-      height: 30mm;
-      background: rgba(244, 236, 214, 0.94);
-      border: 0.45mm solid #b58c42;
-      box-shadow: 0 2mm 6mm rgba(56, 34, 16, 0.28);
+      width: 38mm;
+      height: 38mm;
+      border-radius: 50%;
+      padding: 1.4mm;
+      background: linear-gradient(145deg, #f3dca2, #b88735 55%, #edd294);
+      box-shadow: 0 3mm 9mm rgba(48, 28, 12, 0.36);
+      overflow: hidden;
       display: grid;
       place-items: center;
     }
 
-    .cover-crest::before {
-      content: "";
-      position: absolute;
-      inset: 1.8mm;
-      border: 0.25mm solid rgba(181, 140, 66, 0.65);
-    }
-
-    .crest-monogram {
-      font-family: "Cinzel", "Cormorant Garamond", serif;
-      font-size: 26pt;
-      font-weight: 500;
-      letter-spacing: -0.08em;
-      color: #5c3a14;
-      line-height: 1;
+    .cover-crest img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 0.4mm solid #fff9ef;
     }
 
     /* ============ PAGE 2: HALDI CEREMONY ============ */
@@ -409,7 +403,7 @@
     <div class="art-frame">
       <img src="assets/suite-cover-bg.jpg" alt="" class="art-bg" />
       <div class="cover-crest">
-        <span class="crest-monogram">SV</span>
+        <img src="assets/vs-logo.jpg" alt="VS monogram crest" />
       </div>
     </div>
     <p class="outer-label-bottom">Latur</p>
