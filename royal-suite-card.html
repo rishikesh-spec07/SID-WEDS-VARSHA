@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Siddharth &amp; Varsha — Royal Wedding Card Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: 120mm 165mm;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #f5f1e8;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      color: #4a3519;
+    }
+
+    .suite-page {
+      position: relative;
+      width: 120mm;
+      height: 165mm;
+      overflow: hidden;
+      page-break-after: always;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 253, 248, 0.72), transparent 55%),
+        radial-gradient(circle at 80% 80%, rgba(226, 214, 192, 0.35), transparent 55%),
+        #f4efe4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10mm 10mm 9mm;
+    }
+
+    .suite-page:last-child {
+      page-break-after: auto;
+    }
+
+    .outer-label-top,
+    .outer-label-bottom {
+      margin: 0;
+      font-family: "Cinzel", "Cormorant Garamond", serif;
+      font-size: 12.5pt;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: #9e7a2e;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    .outer-spacer {
+      height: 5mm;
+    }
+
+    /* Framed Art Panel (Exact Reference Aesthetic) */
+    .art-frame {
+      position: relative;
+      width: 82mm;
+      height: 130mm;
+      border: 0.7mm solid #a87b34;
+      box-shadow: 0 5mm 12mm -5mm rgba(56, 36, 16, 0.34);
+      overflow: hidden;
+      background: #f7f1e6;
+    }
+
+    .art-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    /* Subtle translucent top canopy wash for outer background elegance */
+    .page-haldi::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 36mm;
+      background: radial-gradient(ellipse at 50% 0%, rgba(164, 128, 184, 0.22), transparent 72%);
+      pointer-events: none;
+    }
+
+    .page-wedding::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 38mm;
+      background: radial-gradient(ellipse at 50% 0%, rgba(214, 152, 82, 0.2), transparent 72%);
+      pointer-events: none;
+    }
+
+    /* ============ PAGE 1: COVER COLLAGE ============ */
+    .cover-crest {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 3;
+      width: 30mm;
+      height: 30mm;
+      background: rgba(244, 236, 214, 0.94);
+      border: 0.45mm solid #b58c42;
+      box-shadow: 0 2mm 6mm rgba(56, 34, 16, 0.28);
+      display: grid;
+      place-items: center;
+    }
+
+    .cover-crest::before {
+      content: "";
+      position: absolute;
+      inset: 1.8mm;
+      border: 0.25mm solid rgba(181, 140, 66, 0.65);
+    }
+
+    .crest-monogram {
+      font-family: "Cinzel", "Cormorant Garamond", serif;
+      font-size: 26pt;
+      font-weight: 500;
+      letter-spacing: -0.08em;
+      color: #5c3a14;
+      line-height: 1;
+    }
+
+    /* ============ PAGE 2: HALDI CEREMONY ============ */
+    .haldi-overlay {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      padding: 15mm 6mm 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .haldi-script {
+      margin: 0 0 1.4mm;
+      font-family: "Great Vibes", cursive;
+      font-size: 27pt;
+      font-weight: 400;
+      line-height: 1;
+      color: #7a428c;
+      text-shadow: 0 1px 6px rgba(255, 252, 244, 0.85);
+    }
+
+    .haldi-quote {
+      margin: 0 0 2.6mm;
+      max-width: 64mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 5.4pt;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      line-height: 1.45;
+      color: #563b62;
+      text-transform: uppercase;
+    }
+
+    .haldi-day {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 26pt;
+      font-weight: 600;
+      line-height: 0.9;
+      color: #6b347d;
+    }
+
+    .haldi-day sup {
+      font-size: 9.5pt;
+      font-weight: 500;
+      margin-left: 0.4mm;
+    }
+
+    .haldi-date {
+      margin: 1.5mm 0 2.2mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 6.2pt;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: #51375c;
+      text-transform: uppercase;
+    }
+
+    .haldi-time {
+      margin: 0;
+      font-family: "Montserrat", sans-serif;
+      font-size: 7.4pt;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: #6b347d;
+      text-transform: uppercase;
+    }
+
+    .haldi-venue {
+      margin: 1.2mm 0 0;
+      font-family: "Montserrat", sans-serif;
+      font-size: 5.8pt;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: #4a3550;
+      text-transform: uppercase;
+    }
+
+    /* ============ PAGE 3: WEDDING NIGHT ============ */
+    .wedding-overlay {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      padding: 16.5mm 6mm 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      color: #f8ecd2;
+    }
+
+    .wedding-script {
+      margin: 0 0 1.4mm;
+      font-family: "Great Vibes", cursive;
+      font-size: 26pt;
+      font-weight: 400;
+      line-height: 1;
+      color: #f5dfb0;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .wedding-quote {
+      margin: 0 0 2.4mm;
+      max-width: 64mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 5.1pt;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      line-height: 1.4;
+      color: rgba(248, 236, 210, 0.92);
+      text-transform: uppercase;
+    }
+
+    .wedding-day {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 25pt;
+      font-weight: 600;
+      line-height: 0.88;
+      color: #f7e2b5;
+    }
+
+    .wedding-day sup {
+      font-size: 9.5pt;
+      font-weight: 500;
+      margin-left: 0.4mm;
+    }
+
+    .wedding-date {
+      margin: 1.4mm 0 2.2mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 6pt;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      color: rgba(248, 236, 210, 0.94);
+      text-transform: uppercase;
+    }
+
+    .wedding-muhurat {
+      margin: 0 0 0.6mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 7.2pt;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: #f3c878;
+      text-transform: uppercase;
+    }
+
+    .wedding-couple-mini {
+      margin: 1.6mm 0 1.4mm;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 8.6pt;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #fff2d6;
+      text-transform: uppercase;
+    }
+
+    .wedding-venue {
+      margin: 0;
+      font-family: "Montserrat", sans-serif;
+      font-size: 5.2pt;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      line-height: 1.45;
+      color: rgba(248, 236, 210, 0.92);
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: ROYAL COVER COLLAGE -->
+  <section class="suite-page page-cover">
+    <p class="outer-label-top">Siddharth &amp; Varsha</p>
+    <div class="art-frame">
+      <img src="assets/suite-cover-bg.jpg" alt="" class="art-bg" />
+      <div class="cover-crest">
+        <span class="crest-monogram">SV</span>
+      </div>
+    </div>
+    <p class="outer-label-bottom">Latur</p>
+  </section>
+
+  <!-- PAGE 2: HALDI CEREMONY -->
+  <section class="suite-page page-haldi">
+    <div class="outer-spacer"></div>
+    <div class="art-frame">
+      <img src="assets/suite-haldi-bg.jpg" alt="" class="art-bg" />
+      <div class="haldi-overlay">
+        <h2 class="haldi-script">Haldi</h2>
+        <p class="haldi-quote">A golden evening made even sweeter with our favourite people</p>
+        <p class="haldi-day">15<sup>th</sup></p>
+        <p class="haldi-date">Monday, February<br />2027</p>
+        <p class="haldi-time">7:00 PM Onwards</p>
+        <p class="haldi-venue">The Gajraj Palace • Khadgaon, Latur</p>
+      </div>
+    </div>
+    <p class="outer-label-bottom">Haldi Ceremony</p>
+  </section>
+
+  <!-- PAGE 3: WEDDING / SHUBH VIVAH -->
+  <section class="suite-page page-wedding">
+    <div class="outer-spacer"></div>
+    <div class="art-frame">
+      <img src="assets/suite-wedding-bg.jpg" alt="" class="art-bg" />
+      <div class="wedding-overlay">
+        <h2 class="wedding-script">Wedding</h2>
+        <p class="wedding-quote">With the blessings of our families &amp; elders</p>
+        <p class="wedding-day">16<sup>th</sup></p>
+        <p class="wedding-date">Tuesday, February<br />2027</p>
+        <p class="wedding-muhurat">Muhurat • 12:58 PM</p>
+        <p class="wedding-couple-mini">Siddharth &amp; Varsha</p>
+        <p class="wedding-venue">
+          The Gajraj Palace<br />
+          Ausa Ring Rd, near Podar School,<br />
+          Khadgaon, Latur, Maharashtra 413531
+        </p>
+      </div>
+    </div>
+    <p class="outer-label-bottom">Wedding</p>
+  </section>
+
+</body>
+</html>
