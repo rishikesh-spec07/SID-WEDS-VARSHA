@@ -275,6 +275,24 @@
 
     const slides = [
       {
+        src: "assets/forever-4.jpg?v=28",
+        pos: "46% 18%",
+        capEn: "Sealed with love, always",
+        capMr: "प्रेमाची गोड साद",
+      },
+      {
+        src: "assets/forever-5.jpg?v=28",
+        pos: "48% 18%",
+        capEn: "Lost in your smile",
+        capMr: "तुझ्या हसण्यात हरवून गेलो",
+      },
+      {
+        src: "assets/forever-6.jpg?v=28",
+        pos: "54% 18%",
+        capEn: "Under a sky full of lights",
+        capMr: "दिव्यांच्या उजेडात एक सुंदर क्षण",
+      },
+      {
         src: "assets/forever-1.jpg?v=21",
         pos: "48% 18%",
         capEn: "Two souls, one forever",

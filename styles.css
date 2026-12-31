@@ -1007,9 +1007,9 @@ body.hero-live .hero-overlay-text .bounce-4 {
 }
 
 .forever-root {
-  max-width: 680px;
+  max-width: 780px;
   margin-inline: auto;
-  padding-inline: 0.25rem;
+  padding-inline: 0.75rem;
 }
 
 .forever-eyebrow {
@@ -1047,22 +1047,26 @@ body[data-lang="mr"] .forever-heading {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem;
+  gap: 1.15rem;
 }
 
 .polaroid-deck {
   position: relative;
-  width: min(82vw, 330px);
+  width: min(72vw, 320px);
   height: 410px;
-  margin-inline: auto;
+  flex-shrink: 0;
   cursor: pointer;
   touch-action: pan-y;
 }
 
 @media (min-width: 720px) {
+  .polaroid-stage-wrap {
+    gap: 3rem;
+  }
+
   .polaroid-deck {
-    width: 360px;
-    height: 445px;
+    width: 420px;
+    height: 525px;
   }
 }
 
@@ -1132,10 +1136,11 @@ body[data-lang="mr"] .polaroid-card figcaption {
 }
 
 .polaroid-card[data-pos="3"],
-.polaroid-card[data-pos="4"] {
+.polaroid-card[data-pos="4"],
+.polaroid-card[data-pos="5"] {
   z-index: 2;
   transform: translate3d(8px, 18px, 0) rotate(2deg) scale(0.87);
-  opacity: 0.7;
+  opacity: 0.65;
 }
 
 /* Slide-out transition when advancing */
