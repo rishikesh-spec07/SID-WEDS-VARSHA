@@ -217,7 +217,99 @@
       text-transform: uppercase;
     }
 
-    /* ============ PAGE 3: WEDDING NIGHT ============ */
+    .page-sangeet::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 36mm;
+      background: radial-gradient(ellipse at 50% 0%, rgba(196, 168, 114, 0.22), transparent 72%);
+      pointer-events: none;
+    }
+
+    /* ============ PAGE 3: SANGEET NIGHT ============ */
+    .sangeet-overlay {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      padding: 18mm 6mm 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      color: #f4eee1;
+    }
+
+    .sangeet-script {
+      margin: 0 0 1.4mm;
+      font-family: "Great Vibes", cursive;
+      font-size: 27pt;
+      font-weight: 400;
+      line-height: 1;
+      color: #f2e2c0;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.72);
+    }
+
+    .sangeet-quote {
+      margin: 0 0 2.6mm;
+      max-width: 64mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 5.1pt;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      line-height: 1.45;
+      color: rgba(244, 236, 222, 0.92);
+      text-transform: uppercase;
+    }
+
+    .sangeet-day {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 26pt;
+      font-weight: 600;
+      line-height: 0.88;
+      color: #f6e4bc;
+    }
+
+    .sangeet-day sup {
+      font-size: 9.5pt;
+      font-weight: 500;
+      margin-left: 0.4mm;
+    }
+
+    .sangeet-date {
+      margin: 1.4mm 0 2.4mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 6.1pt;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      color: rgba(244, 236, 222, 0.94);
+      text-transform: uppercase;
+    }
+
+    .sangeet-note {
+      margin: 0 0 1mm;
+      font-family: "Montserrat", sans-serif;
+      font-size: 6.8pt;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: #efd092;
+      text-transform: uppercase;
+    }
+
+    .sangeet-venue {
+      margin: 0.8mm 0 0;
+      font-family: "Montserrat", sans-serif;
+      font-size: 5.5pt;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      line-height: 1.45;
+      color: rgba(244, 236, 222, 0.9);
+      text-transform: uppercase;
+    }
+
+    /* ============ PAGE 4: WEDDING NIGHT ============ */
     .wedding-overlay {
       position: relative;
       z-index: 2;
@@ -340,7 +432,24 @@
     <p class="outer-label-bottom">Haldi Ceremony</p>
   </section>
 
-  <!-- PAGE 3: WEDDING / SHUBH VIVAH -->
+  <!-- PAGE 3: SANGEET NIGHT -->
+  <section class="suite-page page-sangeet">
+    <div class="outer-spacer"></div>
+    <div class="art-frame">
+      <img src="assets/suite-sangeet-bg.jpg" alt="" class="art-bg" />
+      <div class="sangeet-overlay">
+        <h2 class="sangeet-script">Sangeet</h2>
+        <p class="sangeet-quote">Under the canopy of lights, with music in the air and love all around</p>
+        <p class="sangeet-day">15<sup>th</sup></p>
+        <p class="sangeet-date">Monday, February<br />2027</p>
+        <p class="sangeet-note">Followed by Haldi • 7:00 PM</p>
+        <p class="sangeet-venue">The Gajraj Palace<br />Khadgaon, Latur</p>
+      </div>
+    </div>
+    <p class="outer-label-bottom">Sangeet</p>
+  </section>
+
+  <!-- PAGE 4: WEDDING / SHUBH VIVAH -->
   <section class="suite-page page-wedding">
     <div class="outer-spacer"></div>
     <div class="art-frame">
