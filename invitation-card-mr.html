@@ -2,10 +2,10 @@
 <html lang="mr">
 <head>
   <meta charset="UTF-8" />
-  <title>वर्षा आणि सिद्धार्थ — शुभ विवाह निमंत्रण पत्रिका</title>
+  <title>वर्षा व सिद्धार्थ — शुभ विवाह पत्रिका</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Yatra+One&display=swap" rel="stylesheet" />
   <style>
     @page {
       size: 108mm 192mm;
@@ -21,25 +21,20 @@
     html, body {
       margin: 0;
       padding: 0;
-      background: #fbf6ec;
+      background: #f7f0e2;
       font-family: "Noto Serif Devanagari", serif;
-      color: #421d24;
+      color: #3d2117;
     }
 
-    .card-page {
+    .patrika-page {
       position: relative;
       width: 108mm;
       height: 192mm;
       overflow: hidden;
-      page-break-after: always;
-      background: #fbf6ec;
+      background: #f7f0e2;
     }
 
-    .card-page:last-child {
-      page-break-after: auto;
-    }
-
-    .card-bg {
+    .patrika-bg {
       position: absolute;
       inset: 0;
       width: 100%;
@@ -48,425 +43,188 @@
       z-index: 0;
     }
 
-    .card-content {
+    .patrika-content {
       position: relative;
       z-index: 2;
       width: 100%;
-      height: 100%;
+      padding: 21mm 16mm 0;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
     }
 
-    /* ============ PAGE 1: SAVE THE DATE (मराठी) ============ */
-    .p1-content {
-      padding: 55mm 10mm 34mm;
-      justify-content: flex-start;
-    }
-
-    .ornament {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2.5mm;
-      color: #b58c42;
-      margin: 1.8mm 0;
-    }
-
-    .ornament .line {
-      width: 14mm;
-      height: 0.28mm;
-      background: linear-gradient(90deg, transparent, #b58c42, transparent);
-    }
-
-    .ornament .diamond {
-      font-size: 6pt;
-    }
-
-    .ganesh-line {
-      font-size: 9pt;
+    .ganesh-text {
+      margin: 0 0 2mm;
+      font-size: 7.2pt;
       font-weight: 600;
-      color: #7c2036;
+      color: #5b2e1e;
       letter-spacing: 0.03em;
-      margin: 0 0 2.4mm;
     }
 
-    .p1-title {
+    .person-block {
+      width: 100%;
+    }
+
+    .person-name {
       margin: 0;
       font-size: 13pt;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      color: #8f6b29;
+      line-height: 1.2;
+      color: #3b1c12;
     }
 
-    .p1-sub {
-      margin: 2mm 0 5.5mm;
-      font-size: 8pt;
+    .person-parents {
+      margin: 0.4mm 0 0;
+      font-size: 6.3pt;
       font-weight: 500;
-      color: #6b4e37;
+      line-height: 1.38;
+      color: #4f2f21;
     }
 
-    .p1-name {
-      margin: 0;
-      font-size: 27pt;
-      font-weight: 700;
-      line-height: 1.15;
-      color: #7c1831;
+    /* Decorative red-gold scarf knot between Bride & Groom */
+    .knot-icon {
+      margin: 1.6mm 0 1.4mm;
+      display: grid;
+      place-items: center;
     }
 
-    .p1-and {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3mm;
-      margin: 1.8mm 0 2mm;
-      font-size: 11pt;
-      font-weight: 500;
-      color: #9e752c;
-    }
-
-    .p1-and span.line {
-      width: 16mm;
-      height: 0.28mm;
-      background: linear-gradient(90deg, transparent, #c09648, transparent);
-    }
-
-    .p1-weekday {
-      margin: 8mm 0 1.5mm;
+    .yancha {
+      margin: 1.2mm 0 0.1mm;
       font-size: 8.6pt;
       font-weight: 600;
-      color: #7a5824;
+      color: #4d291a;
     }
 
-    .p1-date-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3.5mm;
-      margin: 0.5mm 0 4.5mm;
-    }
-
-    .p1-month, .p1-year {
-      font-size: 10.5pt;
-      font-weight: 600;
-      color: #7a5824;
-      padding: 1.5mm 0;
-      border-top: 0.28mm solid #c69f54;
-      border-bottom: 0.28mm solid #c69f54;
-      min-width: 22mm;
-    }
-
-    .p1-day {
-      font-size: 28pt;
+    .shubh-vivah {
+      margin: 0 0 1.2mm;
+      font-size: 13pt;
       font-weight: 700;
-      line-height: 0.98;
-      color: #7c1831;
-      padding: 0 3.2mm;
-      border-left: 0.3mm solid #c69f54;
-      border-right: 0.3mm solid #c69f54;
+      letter-spacing: 0.03em;
+      color: #3b1c12;
     }
 
-    .p1-loc-city {
-      margin: 2mm 0 0.6mm;
-      font-size: 9.8pt;
-      font-weight: 700;
-      color: #4f312b;
-    }
-
-    .p1-loc-state {
+    .invite-para {
       margin: 0;
-      font-size: 7.4pt;
-      font-weight: 500;
-      color: #826243;
-    }
-
-    .p1-haldi-pill {
-      margin-top: 4.2mm;
-      padding: 1.4mm 4mm;
-      border-radius: 99px;
-      border: 0.28mm solid rgba(182, 134, 48, 0.55);
-      background: rgba(255, 250, 238, 0.78);
-      font-size: 7.2pt;
-      font-weight: 600;
-      color: #784c14;
-    }
-
-    /* ============ PAGE 2: FULL WEDDING INVITATION (मराठी) ============ */
-    .p2-content {
-      padding: 25mm 14mm 36mm;
-      justify-content: flex-start;
-    }
-
-    .p2-blessing {
-      margin: 0;
-      font-size: 7.2pt;
-      font-weight: 500;
-      line-height: 1.5;
-      color: #6b4b38;
-    }
-
-    .p2-lotus {
-      margin: 2mm 0;
-      color: #c2426d;
-    }
-
-    .p2-invite-line {
-      margin: 0 0 2.6mm;
-      font-size: 7.4pt;
-      font-weight: 500;
-      line-height: 1.5;
-      color: #5b3b2d;
-    }
-
-    .p2-name {
-      margin: 0;
-      font-size: 19pt;
-      font-weight: 700;
-      line-height: 1.18;
-      color: #72152b;
-    }
-
-    .p2-name small {
-      font-size: 9.8pt;
-      font-weight: 600;
-      color: #8f6224;
-      margin-right: 1mm;
-    }
-
-    .p2-parent {
-      margin: 0.8mm 0 0;
-      font-size: 6.8pt;
-      font-weight: 500;
-      line-height: 1.45;
-      color: #5c4034;
-    }
-
-    .p2-parent strong {
-      font-weight: 700;
-      color: #3f221d;
-    }
-
-    .p2-weds {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2.5mm;
-      margin: 2.2mm 0 1.8mm;
-      font-size: 9.8pt;
-      font-weight: 600;
-      color: #8f6224;
-    }
-
-    .p2-weds span.line {
-      width: 11mm;
-      height: 0.25mm;
-      background: linear-gradient(90deg, transparent, #c09648, transparent);
-    }
-
-    .p2-event-block {
-      width: 100%;
-      margin-top: 3.4mm;
-    }
-
-    .p2-section-label {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2.2mm;
-      margin: 0 0 1.6mm;
-      font-size: 7.6pt;
-      font-weight: 700;
-      color: #7d5319;
-    }
-
-    .p2-section-label span.line {
-      width: 8mm;
-      height: 0.25mm;
-      background: #c69c52;
-    }
-
-    .p2-date-grid {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2.5mm;
-      color: #3e221e;
-    }
-
-    .p2-date-grid svg {
-      color: #9e7430;
-      flex-shrink: 0;
-    }
-
-    .p2-date-text {
-      text-align: left;
-      line-height: 1.3;
-      font-size: 8.6pt;
-      font-weight: 700;
-    }
-
-    .p2-date-text small {
-      display: block;
-      font-size: 6.4pt;
-      font-weight: 500;
-      color: #6b4b38;
-    }
-
-    .p2-subtimes {
-      margin: 1mm 0 0;
-      font-size: 6.5pt;
-      font-weight: 600;
-      line-height: 1.45;
-      color: #6a442c;
-      text-align: center;
-    }
-
-    .p2-venue-block {
-      width: 100%;
-      margin-top: 3.8mm;
-    }
-
-    .p2-venue-name {
-      margin: 0 0 0.6mm;
-      font-size: 11.2pt;
-      font-weight: 700;
-      color: #72152b;
-    }
-
-    .p2-venue-addr {
-      margin: 0 auto;
       max-width: 72mm;
-      font-size: 6.6pt;
-      font-weight: 500;
-      line-height: 1.5;
-      color: #54372d;
-    }
-
-    .p2-footer-line {
-      margin: 2.8mm 0 0.8mm;
       font-size: 6.4pt;
       font-weight: 500;
       line-height: 1.45;
-      color: #5c3e31;
+      color: #3d2117;
     }
 
-    .p2-marathi-blessing {
-      margin: 0;
-      font-size: 7.8pt;
+    .invite-para strong {
       font-weight: 700;
-      color: #7c2036;
+      color: #5c1922;
+    }
+
+    .gold-swirl {
+      margin: 0.9mm 0 0.7mm;
+      color: #b58d3e;
+    }
+
+    .sub-heading {
+      margin: 0 0 0.5mm;
+      font-size: 7pt;
+      font-weight: 700;
+      color: #4e2618;
+    }
+
+    .venue-name {
+      margin: 0 0 0.3mm;
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #5c1922;
+    }
+
+    .detail-lines {
+      margin: 0;
+      font-size: 6.2pt;
+      font-weight: 500;
+      line-height: 1.42;
+      color: #46281c;
+    }
+
+    .nimantrak-names {
+      margin: 0;
+      font-size: 7pt;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #3e2016;
     }
   </style>
 </head>
 <body>
+  <section class="patrika-page">
+    <img src="assets/pdf-marathi-patrika-bg.jpg" alt="" class="patrika-bg" />
+    <div class="patrika-content">
+      <p class="ganesh-text">|| श्री गणेशाय नमः ||</p>
 
-  <!-- PAGE 1: SAVE THE DATE (मराठी - वधू प्रथम, नंतर वर) -->
-  <section class="card-page">
-    <img src="assets/pdf-save-date-bg.jpg" alt="" class="card-bg" />
-    <div class="card-content p1-content">
-      <p class="ganesh-line">|| श्री गणेशाय नमः ||</p>
-      <div class="ornament"><span class="line"></span><span class="diamond">◆</span><span class="line"></span></div>
-      <h1 class="p1-title">शुभ विवाह निमंत्रण</h1>
-      <p class="p1-sub">या शुभ तारखा जपून ठेवा</p>
-
-      <h2 class="p1-name">वर्षा</h2>
-      <div class="p1-and"><span class="line"></span><span>आणि</span><span class="line"></span></div>
-      <h2 class="p1-name">सिद्धार्थ</h2>
-
-      <p class="p1-weekday">मंगळवार</p>
-      <div class="p1-date-row">
-        <span class="p1-month">फेब्रुवारी</span>
-        <span class="p1-day">१६</span>
-        <span class="p1-year">२०२७</span>
-      </div>
-
-      <div class="ornament"><span class="line"></span><span class="diamond">❀</span><span class="line"></span></div>
-      <p class="p1-loc-city">द गजराज पॅलेस</p>
-      <p class="p1-loc-state">खडगाव, लातूर, महाराष्ट्र</p>
-      <div class="p1-haldi-pill">हळद: १५ फेब्रु. सायं. ७:०० • मुहूर्त: दु. १२:५८</div>
-    </div>
-  </section>
-
-  <!-- PAGE 2: FULL WEDDING INVITATION (मराठी - वधू प्रथम, नंतर वर) -->
-  <section class="card-page">
-    <img src="assets/pdf-invite-bg.jpg" alt="" class="card-bg" />
-    <div class="card-content p2-content">
-      <p class="ganesh-line">|| श्री गणेशाय नमः ||</p>
-      <p class="p2-blessing">वडीलधाऱ्यांच्या आशीर्वादाने व आमच्या<br />कुटुंबीयांच्या सहकार्याने</p>
-
-      <div class="p2-lotus" aria-hidden="true">
-        <svg viewBox="0 0 60 28" width="26" height="12" fill="currentColor">
-          <path d="M30 2C26 9 25 16 30 23C35 16 34 9 30 2Z" />
-          <path d="M30 23C22 20 18 14 16 8C22 10 26 15 30 23Z" opacity="0.82" />
-          <path d="M30 23C38 20 42 14 44 8C38 10 34 15 30 23Z" opacity="0.82" />
-          <path d="M30 23C19 24 12 20 9 15C16 15 23 18 30 23Z" opacity="0.62" />
-          <path d="M30 23C41 24 48 20 51 15C44 15 37 18 30 23Z" opacity="0.62" />
-        </svg>
-      </div>
-
-      <p class="p2-invite-line">खालील शुभ विवाह सोहळ्यास<br />आपणास सस्नेह निमंत्रण</p>
-
-      <h2 class="p2-name"><small>चि. सौ. कां.</small>वर्षा चाटे</h2>
-      <p class="p2-parent">सुकन्या: <strong>श्री. किसन चाटे</strong> व <strong>सौ. अनुसया चाटे</strong></p>
-
-      <div class="p2-weds"><span class="line"></span><span>शुभ विवाह</span><span class="line"></span></div>
-
-      <h2 class="p2-name"><small>चि.</small>सिद्धार्थ तांदळे</h2>
-      <p class="p2-parent">सुपुत्र: <strong>श्री. सुनील तांदळे</strong> व <strong>सौ. नूतन तांदळे</strong></p>
-
-      <div class="p2-event-block">
-        <p class="p2-section-label"><span class="line"></span>हळद समारंभ<span class="line"></span></p>
-        <div class="p2-date-grid">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
-            <rect x="3" y="4" width="18" height="18" rx="2.5" />
-            <path d="M16 2v4M8 2v4M3 10h18" />
-          </svg>
-          <div class="p2-date-text">
-            <small>सोमवार • सायं. ७:०० वा.</small>
-            १५ फेब्रुवारी २०२७
-          </div>
-        </div>
-      </div>
-
-      <div class="p2-event-block">
-        <p class="p2-section-label"><span class="line"></span>शुभ विवाह सोहळा<span class="line"></span></p>
-        <div class="p2-date-grid">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
-            <rect x="3" y="4" width="18" height="18" rx="2.5" />
-            <path d="M16 2v4M8 2v4M3 10h18" />
-          </svg>
-          <div class="p2-date-text">
-            <small>मंगळवार</small>
-            १६ फेब्रुवारी २०२७
-          </div>
-        </div>
-        <p class="p2-subtimes">
-          विधी (सप्तपदी): स. ७:४५ वा. &nbsp;|&nbsp; शुभ मुहूर्त: दु. १२:५८ वा.
+      <!-- BRIDE FIRST -->
+      <div class="person-block">
+        <h2 class="person-name">चि. सौ. कां. वर्षा चाटे</h2>
+        <p class="person-parents">
+          सौ. अनुसया व श्री. किसन चाटे<br />
+          यांची सुकन्या
         </p>
       </div>
 
-      <div class="p2-venue-block">
-        <p class="p2-section-label"><span class="line"></span>विवाह स्थळ<span class="line"></span></p>
-        <p class="p2-venue-name">द गजराज पॅलेस</p>
-        <p class="p2-venue-addr">
-          औसा रिंग रोड, पोदार स्कूल जवळ,<br />
-          खडगाव, लातूर, महाराष्ट्र ४१३५३१
-        </p>
-      </div>
-
-      <div class="p2-lotus" style="margin-top: 3mm;" aria-hidden="true">
-        <svg viewBox="0 0 60 28" width="22" height="10" fill="currentColor">
-          <path d="M30 2C26 9 25 16 30 23C35 16 34 9 30 2Z" />
-          <path d="M30 23C22 20 18 14 16 8C22 10 26 15 30 23Z" opacity="0.82" />
-          <path d="M30 23C38 20 42 14 44 8C38 10 34 15 30 23Z" opacity="0.82" />
+      <!-- Subtle traditional gathbandhan / heart knot -->
+      <div class="knot-icon" aria-hidden="true">
+        <svg viewBox="0 0 60 28" width="32" height="15" fill="none">
+          <path d="M12 6C16 14 23 18 30 16C25 22 18 24 12 20C10 15 10 10 12 6Z" fill="#e6b35a" />
+          <path d="M48 6C44 14 37 18 30 16C35 22 42 24 48 20C50 15 50 10 48 6Z" fill="#d94235" />
+          <circle cx="30" cy="17" r="3.6" fill="#c73228" stroke="#f0c76e" stroke-width="1" />
         </svg>
       </div>
 
-      <p class="p2-footer-line">आमच्या या आनंदोत्सवात आपण<br />सहकुटुंब सहपरिवार सहभागी व्हावे</p>
-      <p class="p2-marathi-blessing">आपलीच उपस्थिती, हाच आमचा आशीर्वाद</p>
+      <!-- GROOM SECOND -->
+      <div class="person-block">
+        <h2 class="person-name">चि. सिद्धार्थ तांदळे</h2>
+        <p class="person-parents">
+          सौ. नूतन व श्री. सुनील तांदळे<br />
+          यांचे चिरंजीव
+        </p>
+      </div>
+
+      <p class="yancha">यांचा</p>
+      <h1 class="shubh-vivah">|| शुभविवाह ||</h1>
+
+      <p class="invite-para">
+        <strong>मंगळवार दि. १६ फेब्रुवारी २०२७</strong> रोजी<br />
+        विधी (सप्तपदी): <strong>स. ७:४५ वा.</strong> | शुभ मुहूर्त: <strong>दु. १२:५८ वा.</strong><br />
+        हळद समारंभ: <strong>सोमवार दि. १५ फेब्रुवारी २०२७, सायं. ७:०० वा.</strong><br />
+        करण्याचे योजिले आहे. तरी आपली उपस्थिती प्रार्थनीय आहे.
+      </p>
+
+      <div class="gold-swirl" aria-hidden="true">
+        <svg viewBox="0 0 220 22" width="128" height="13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+          <path d="M8 10 C32 2, 62 12, 92 10 L102 10" />
+          <path d="M212 10 C188 2, 158 12, 128 10 L118 10" />
+          <circle cx="110" cy="10" r="2.6" fill="currentColor" />
+          <path d="M100 10 C104 4, 108 16, 110 10 C112 16, 116 4, 120 10" />
+        </svg>
+      </div>
+
+      <p class="sub-heading">कार्यस्थळ</p>
+      <p class="venue-name">द गजराज पॅलेस</p>
+      <p class="detail-lines">
+        औसा रिंग रोड, पोदार स्कूल जवळ,<br />
+        खडगाव, लातूर, महाराष्ट्र – ४१३५३१
+      </p>
+
+      <div class="gold-swirl" aria-hidden="true">
+        <svg viewBox="0 0 220 22" width="128" height="13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+          <path d="M8 10 C32 2, 62 12, 92 10 L102 10" />
+          <path d="M212 10 C188 2, 158 12, 128 10 L118 10" />
+          <circle cx="110" cy="10" r="2.6" fill="currentColor" />
+          <path d="M100 10 C104 4, 108 16, 110 10 C112 16, 116 4, 120 10" />
+        </svg>
+      </div>
+
+      <p class="sub-heading">निमंत्रक</p>
+      <p class="nimantrak-names">समस्त चाटे व तांदळे परिवार व आप्तेष्ट</p>
     </div>
   </section>
-
 </body>
 </html>
